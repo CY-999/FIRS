@@ -7,6 +7,8 @@ import main
 import test
 import copy
 import config
+import os
+import psutil
 
 
 def ImageTrain(helper, start_epoch, local_model, target_model, is_poison,agent_name_keys):
@@ -14,6 +16,11 @@ def ImageTrain(helper, start_epoch, local_model, target_model, is_poison,agent_n
     epochs_submit_update_dict = dict()
     num_samples_dict = dict()
     current_number_of_adversaries=0
+
+    profile_on = bool(helper.params.get("profile_overhead", False))
+    profile_rounds = int(helper.params.get("profile_rounds", 10))
+    proc = psutil.Process(os.getpid())
+
     for temp_name in agent_name_keys:
         if temp_name in helper.params['adversary_list']:
             current_number_of_adversaries+=1
@@ -27,6 +34,14 @@ def ImageTrain(helper, start_epoch, local_model, target_model, is_poison,agent_n
             last_local_model[name] = target_model.state_dict()[name].clone()
 
         agent_name_key = agent_name_keys[model_id]
+
+        if profile_on and torch.cuda.is_available():
+            torch.cuda.reset_peak_memory_stats()
+        cpu_rss0 = proc.memory_info().rss  # bytes
+        client_wall_t0 = time.perf_counter()
+        prefilter_s = 0.0
+        kept_ratio = None
+
         ## Synchronize LR and models
         model = local_model
         model.copy_params(target_model.state_dict())
@@ -47,6 +62,15 @@ def ImageTrain(helper, start_epoch, local_model, target_model, is_poison,agent_n
             if len(helper.params['adversary_list']) == 1:
                 adversarial_index = -1  # the global pattern
 
+        # ===== per-client overhead start =====
+        train_t0 = time.perf_counter()
+        client_wall_t0 = time.perf_counter()   # 如果你也要 wall time
+        if profile_on and torch.cuda.is_available():
+            torch.cuda.reset_peak_memory_stats()
+        cpu_rss0 = proc.memory_info().rss
+        prefilter_s = 0.0
+        kept_ratio = None   # 或者你自己做平均 kept_ratio_sum/num
+        # ===== end init =====
         for epoch in range(start_epoch, start_epoch + helper.params['aggr_epoch_interval']):
 
             target_params_variables = dict()
@@ -76,22 +100,40 @@ def ImageTrain(helper, start_epoch, local_model, target_model, is_poison,agent_n
                     dataset_size = 0
                     dis2global_list=[]
                     for batch_id, batch in enumerate(data_iterator):
-                        data, targets, poison_num = helper.get_poison_batch(batch, adversarial_index=adversarial_index,evaluation=False)
+                        data, targets, poison_num = helper.get_poison_batch(
+                            batch, adversarial_index=adversarial_index, evaluation=False
+                        )
                         poison_optimizer.zero_grad()
-                        dataset_size += len(data)
                         poison_data_count += poison_num
+
+                        # before forward: optional prefilter
+                        if profile_on and getattr(helper, "client_filter", False):
+                            pf_t0 = time.perf_counter()
+                            data, targets, kept_ratio = helper.prefilter_batch_if_needed(data, targets, agent_name_key)
+                            prefilter_s += (time.perf_counter() - pf_t0)
+
+                            # ===== FIX 1: guard against empty batch after filtering =====
+                            if (data is None) or (targets is None) or (not torch.is_tensor(data)) or data.size(0) == 0:
+                                # optional: count empty batches for debugging / profiling
+                                helper.prefilter_empty_batches = getattr(helper, "prefilter_empty_batches", 0) + 1
+                                main.logger.warning(
+                                    f"[PREFILTER][EMPTY-BATCH] client={agent_name_key} epoch={epoch} "
+                                    f"internal_epoch={internal_epoch} batch_id={batch_id}; skip this batch."
+                                )
+                                continue
+
+                        # ===== FIX 2: dataset_size must count kept samples only =====
+                        dataset_size += data.size(0)
 
                         output = model(data)
                         class_loss = nn.functional.cross_entropy(output, targets)
 
                         distance_loss = helper.model_dist_norm_var(model, target_params_variables)
-                        # Lmodel = αLclass + (1 − α)Lano; alpha_loss =1 fixed
-                        loss = helper.params['alpha_loss'] * class_loss + \
-                               (1 - helper.params['alpha_loss']) * distance_loss
+                        loss = helper.params['alpha_loss'] * class_loss + (1 - helper.params['alpha_loss']) * distance_loss
                         loss.backward()
 
-                        # get gradients
-                        if helper.params['aggregation_methods']==config.AGGR_FOOLSGOLD:
+                        # get gradients (unchanged)
+                        if helper.params['aggregation_methods'] == config.AGGR_FOOLSGOLD:
                             for i, (name, params) in enumerate(model.named_parameters()):
                                 if params.requires_grad:
                                     if internal_epoch == 1 and batch_id == 0:
@@ -101,7 +143,8 @@ def ImageTrain(helper, start_epoch, local_model, target_model, is_poison,agent_n
 
                         poison_optimizer.step()
                         total_loss += loss.data
-                        pred = output.data.max(1)[1]  # get the index of the max log-probability
+
+                        pred = output.data.max(1)[1]
                         correct += pred.eq(targets.data.view_as(pred)).cpu().sum().item()
 
                         if helper.params["batch_track_distance"]:
@@ -119,6 +162,12 @@ def ImageTrain(helper, start_epoch, local_model, target_model, is_poison,agent_n
                         scheduler.step()
                         main.logger.info(f'Current lr: {scheduler.get_lr()}')
 
+                    if dataset_size == 0:
+                        main.logger.warning(
+                            f"[PREFILTER][NO-KEPT-SAMPLES] client={agent_name_key} epoch={epoch} internal_epoch={internal_epoch}. "
+                            f"All batches filtered out; skip logging/vis for this internal epoch."
+                        )
+                        continue
                     acc = 100.0 * (float(correct) / float(dataset_size))
                     total_l = total_loss / dataset_size
                     main.logger.info(
@@ -309,6 +358,23 @@ def ImageTrain(helper, start_epoch, local_model, target_model, is_poison,agent_n
                 epochs_local_update_list.append(client_grad)
             else:
                 epochs_local_update_list.append(local_model_update_dict)
+
+        # ===== per-client overhead end =====
+        train_s = time.perf_counter() - train_t0
+        client_wall_s = time.perf_counter() - client_wall_t0
+
+        peak_gpu_mib = None
+        if profile_on and torch.cuda.is_available():
+            peak_gpu_mib = torch.cuda.max_memory_allocated() / (1024**2)
+        peak_cpu_mb = max(cpu_rss0, proc.memory_info().rss) / (1024**2)
+
+        if profile_on and (start_epoch - helper.start_epoch) < profile_rounds:
+            main.logger.info(
+                f"[OVERHEAD][CLIENT] round={start_epoch} client={agent_name_key} "
+                f"prefilter_s={prefilter_s:.4f} train_s={train_s:.4f} wall_s={client_wall_s:.4f} "
+                f"kept_ratio={kept_ratio} peak_gpu_mib={peak_gpu_mib} peak_cpu_mb={peak_cpu_mb:.2f}"
+            )
+        # ===== end =====
 
         epochs_submit_update_dict[agent_name_key] = epochs_local_update_list
 

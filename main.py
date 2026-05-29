@@ -31,7 +31,7 @@ os.environ['KMP_DUPLICATE_LIB_OK'] = 'True'
 logger = logging.getLogger("logger")
 # logger.setLevel("ERROR")
 
-vis = visdom.Visdom(port=8098)
+vis = visdom.Visdom(port=8102)
 criterion = torch.nn.CrossEntropyLoss()
 torch.manual_seed(1)
 torch.cuda.manual_seed(1)
@@ -89,7 +89,7 @@ if __name__ == '__main__':
     parser.add_argument('--params', dest='params')
     args = parser.parse_args()
     with open(f'./{args.params}', 'r') as f:
-        params_loaded = yaml.load(f)
+        params_loaded = yaml.load(f, Loader=yaml.SafeLoader)
     current_time = datetime.datetime.now().strftime('%b.%d_%H.%M.%S')
     if params_loaded['type'] == config.TYPE_LOAN:
         helper = LoanHelper(current_time=current_time, params=params_loaded,
@@ -134,6 +134,13 @@ if __name__ == '__main__':
 
     for epoch in range(helper.start_epoch, helper.params['epochs'] + 1, helper.params['aggr_epoch_interval']):
         start_time = time.time()
+        # ===== overhead profiling (round-level) =====
+        profile_on = bool(helper.params.get("profile_overhead", False))
+        profile_rounds = int(helper.params.get("profile_rounds", 10))
+        if profile_on and torch.cuda.is_available():
+            torch.cuda.reset_peak_memory_stats()
+        round_wall_t0 = time.perf_counter()
+
         t = time.time()
 
         agent_name_keys = helper.participants_list
@@ -172,23 +179,60 @@ if __name__ == '__main__':
         weight_accumulator, updates = helper.accumulate_weight(weight_accumulator, epochs_submit_update_dict,
                                                                agent_name_keys, num_samples_dict)
         is_updated = True
-        if helper.params['aggregation_methods'] == config.AGGR_MEAN:
+        aggr_method = str(helper.params.get('aggregation_methods', config.AGGR_MEAN)).lower()
+        if aggr_method == config.AGGR_MEAN:
             # Average the models
             is_updated = helper.average_shrink_models(weight_accumulator=weight_accumulator,
                                                       target_model=helper.target_model,
                                                       epoch_interval=helper.params['aggr_epoch_interval'])
             num_oracle_calls = 1
-        elif helper.params['aggregation_methods'] == config.AGGR_GEO_MED:
+        elif aggr_method == config.AGGR_GEO_MED:
             maxiter = helper.params['geom_median_maxiter']
             num_oracle_calls, is_updated, names, weights, alphas = helper.geometric_median_update(helper.target_model, updates, maxiter=maxiter)
             vis_agg_weight(helper, names, weights, epoch, vis, adversarial_name_keys)
             vis_fg_alpha(helper, names, alphas, epoch, vis, adversarial_name_keys)
 
-        elif helper.params['aggregation_methods'] == config.AGGR_FOOLSGOLD:
+        elif aggr_method == config.AGGR_FOOLSGOLD:
             is_updated, names, weights, alphas = helper.foolsgold_update(helper.target_model, updates)
             vis_agg_weight(helper,names,weights,epoch,vis,adversarial_name_keys)
             vis_fg_alpha(helper,names,alphas,epoch,vis,adversarial_name_keys )
             num_oracle_calls = 1
+        elif aggr_method == config.AGGR_FLTRUST:
+            # updates 的结构：{ client_id: (num_samples, client_update_dict) }
+            # 这是 accumulate_weight 返回的第二个量，已经在上游准备好了
+            is_updated, names, trust_scores = helper.fltrust_update(
+                helper.target_model, updates, root_loader=None  # 不传则由 helper 内部构造根集
+            )
+            # 直接复用现有可视化，权重即 trust score
+            vis_agg_weight(helper, names, trust_scores, epoch, vis, adversarial_name_keys)
+            num_oracle_calls = 1
+        elif aggr_method == config.AGGR_FLDETECTOR:
+            is_updated, names, scores = helper.fldetector_update(helper.target_model, updates)
+            vis_agg_weight(helper, names, scores, epoch, vis, adversarial_name_keys)
+            num_oracle_calls = 1
+        elif aggr_method == config.AGGR_LEADFL:
+            is_updated, names, scores = helper.leadfl_update(helper.target_model, updates)
+            vis_agg_weight(helper, names, scores, epoch, vis, adversarial_name_keys)
+            num_oracle_calls = 1
+        elif aggr_method == config.AGGR_FLIP:
+            is_updated, names, scores = helper.flip_update(helper.target_model, updates)
+            vis_agg_weight(helper, names, scores, epoch, vis, adversarial_name_keys)
+            num_oracle_calls = 1
+        else:
+            logger.info(f"Unknown aggregation method '{aggr_method}', fallback to mean")
+            is_updated = helper.average_shrink_models(weight_accumulator=weight_accumulator,
+                                                      target_model=helper.target_model,
+                                                      epoch_interval=helper.params['aggr_epoch_interval'])
+            num_oracle_calls = 1
+
+        round_wall_s = time.perf_counter() - round_wall_t0
+        round_peak_gpu_mib = None
+        if profile_on and torch.cuda.is_available():
+            round_peak_gpu_mib = torch.cuda.max_memory_allocated() / (1024**2)
+
+        if profile_on and (epoch - helper.start_epoch) < profile_rounds:
+            logger.info(f"[OVERHEAD][ROUND] epoch={epoch} wall_s={round_wall_s:.4f} peak_gpu_mib={round_peak_gpu_mib}")
+
 
         # clear the weight_accumulator
         weight_accumulator = helper.init_weight_accumulator(helper.target_model)

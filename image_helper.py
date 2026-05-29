@@ -3,12 +3,15 @@ import matplotlib.pyplot as plt
 
 import torch
 import torch.utils.data
+import torch.nn.functional as F
+from torch.utils.data.sampler import SubsetRandomSampler
 
 from helper import Helper
 import random
 import logging
 from torchvision import datasets, transforms
 import numpy as np
+import torchvision.transforms as T  # 顶部已 import 可忽略
 
 from models.resnet_cifar import ResNet18
 from models.MnistNet import MnistNet
@@ -28,6 +31,169 @@ import json
 
 
 class ImageHelper(Helper):
+    # ===== 在线筛除需要的配置/加载/打分 =====
+    def _prefilter__ensure_cfg(self):
+        """确保与预筛除相关的超参存在，并设置默认值（仅供在线筛除使用）"""
+        # 是否启用（在线）
+        self.client_filter = bool(self.params.get('client_filter', False))
+        # 阈值
+        self.prefilter_threshold = float(self.params.get('prefilter_threshold', 0.5))
+        # 生效范围：'poisoned' 或 'all'
+        self.prefilter_apply_to = str(self.params.get('prefilter_apply_to', 'poisoned')).lower()
+        # 权重路径
+        self.prefilter_path = self.params.get('prefilter_path', 'saved_models/prefilter/grid_best1.pth')
+        # 设备
+        self._prefilter_device = device
+        # 模型占位
+        if not hasattr(self, "_prefilter_model"):
+            self._prefilter_model = None
+
+    def _prefilter__load_model(self):
+        """懒加载 best.pth（兼容多种保存格式），仅在第一次使用时加载（仅供在线筛除）"""
+        if getattr(self, "_prefilter_model", None) is not None:
+            return
+        from models.model_resnet_grid import ResNet18Dist  # 延迟导入，避免影响主流程
+
+        assert isinstance(self.prefilter_path, str) and len(self.prefilter_path) > 0, \
+            "[PREFILTER] prefilter_path 未设置"
+
+        # 先加载 ckpt 并提取 state_dict
+        ckpt = torch.load(self.prefilter_path, map_location='cpu')
+        if isinstance(ckpt, dict):
+            if isinstance(ckpt.get('state_dict', None), dict):
+                state = ckpt['state_dict']
+            elif isinstance(ckpt.get('model', None), dict):
+                state = ckpt['model']
+            else:
+                state = ckpt
+        else:
+            state = ckpt.state_dict() if hasattr(ckpt, 'state_dict') else ckpt
+
+        # 去常见前缀
+        def strip_prefix(d, prefix):
+            if any(k.startswith(prefix) for k in d.keys()):
+                return {k[len(prefix):]: v for k, v in d.items()}
+            return d
+        state = strip_prefix(state, 'module.')
+        state = strip_prefix(state, 'model.')
+
+        # —— 依据 checkpoint 推断 dist_stem 的输入维度，以匹配 bins/grid_size ——
+        in_dim_ckpt = None
+        for k, v in state.items():
+            if k.endswith('dist_stem._proj.0.weight') and v.ndim == 1:
+                in_dim_ckpt = int(v.numel())
+                break
+
+        # 缺省参数（与你当前模型文件一致：bins=32, grid_size=-1→自动=8）
+        bins, grid_size = 32, -1
+        # 若检测到 432 → 典型地对应 grid_size=3, bins=12
+        if in_dim_ckpt == 432:
+            bins, grid_size = 12, 3
+        # 若检测到 6912 → 典型地对应 grid_size=8, bins=32
+        elif in_dim_ckpt == 6912:
+            bins, grid_size = 32, 8
+
+        mdl = ResNet18Dist(pretrained=False, bins=bins, dist_dim=128, grid_size=grid_size)
+
+        # ---- 预热 dist_stem，使其延迟创建的 _proj 子模块被注册（最小改动）
+        try:
+            with torch.no_grad():
+                if self.params.get('type') == config.TYPE_CIFAR:
+                    _sz = 32
+                elif self.params.get('type') == config.TYPE_TINYIMAGENET:
+                    _sz = 64
+                else:
+                    _sz = int(self.params.get('prefilter_warmup_size', 224))
+                _ = mdl.dist_stem(torch.zeros(1, 3, _sz, _sz))
+        except Exception as e:
+            print(f"[PREFILTER] warmup failed (non-fatal): {e}")
+
+        # ---- 只加载“键存在且形状一致”的参数，避免 size mismatch 报错 ----
+        model_dict = mdl.state_dict()
+        compatible = {}
+        missing_keys = []
+        unexpected_keys = []
+        for k, v in state.items():
+            if k in model_dict:
+                if tuple(v.shape) == tuple(model_dict[k].shape):
+                    compatible[k] = v
+                else:
+                    # 形状不一致 → 跳过
+                    pass
+            else:
+                unexpected_keys.append(k)
+
+        model_dict.update(compatible)
+        mdl.load_state_dict(model_dict, strict=False)
+
+        # 统计未加载的模型参数键（可选输出）
+        for k in mdl.state_dict().keys():
+            if k not in compatible and k not in state:
+                missing_keys.append(k)
+
+        if missing_keys:
+            print(f"[PREFILTER] Warning: missing keys (not loaded): {missing_keys[:10]}{' ...' if len(missing_keys)>10 else ''}")
+        if unexpected_keys:
+            print(f"[PREFILTER] Warning: unexpected keys (ignored): {unexpected_keys[:10]}{' ...' if len(unexpected_keys)>10 else ''}")
+
+        self._prefilter_model = mdl.to(self._prefilter_device).eval()
+
+    def _prefilter__score_tensor_batch(self, imgs: torch.Tensor) -> torch.Tensor:
+        """
+        对一个 Tensor 批（B, C, H, W）打分，返回形状 [B] 的“可疑概率”
+        仅在线筛除使用。
+        """
+        self._prefilter__ensure_cfg()
+        self._prefilter__load_model()
+
+        # 注意：模型内部已对 CNN 分支做标准化；分布分支需要原始 [0,1] 像素，这里不再做额外归一化
+        if imgs.device != self._prefilter_device:
+            imgs = imgs.to(self._prefilter_device)
+
+        with torch.no_grad():
+            out = self._prefilter_model(imgs)
+            # 兼容 (logits, dist_feat) / logits
+            if isinstance(out, (list, tuple)):
+                out = out[0]
+            if out.ndim == 1:
+                probs = torch.sigmoid(out)
+            elif out.ndim == 2:
+                if out.size(1) == 1:
+                    probs = torch.sigmoid(out[:, 0])
+                else:
+                    probs = F.softmax(out, dim=1)[:, -1]
+            else:
+                probs = torch.sigmoid(out.view(out.size(0), -1).norm(dim=1))
+        return probs.detach().float().cpu()
+    # ===== 仅供在线筛使用的工具函数到此为止 =====
+    def prefilter_batch_if_needed(self, data: torch.Tensor, targets: torch.Tensor, agent_name_key=None):
+        """
+        输入一个 batch 的 data/targets（已经在 GPU 或 CPU 都可），
+        若启用 client_filter，则按 prefilter_threshold 过滤；否则原样返回。
+        返回: (data_kept, targets_kept, kept_ratio)
+        """
+        self._prefilter__ensure_cfg()
+        if not getattr(self, "client_filter", False):
+            return data, targets, None
+
+        # 打分：返回 CPU 上的 probs [B]
+        probs = self._prefilter__score_tensor_batch(data.detach())
+        keep = (probs < self.prefilter_threshold).numpy()  # True=keep
+
+        B = data.size(0)
+        kept = int(keep.sum())
+        kept_ratio = kept / max(1, B)
+
+        # 若全被过滤，至少保留一个（避免训练崩）
+        if kept == 0:
+            keep[0] = True
+            kept = 1
+            kept_ratio = kept / max(1, B)
+
+        keep_idx = torch.from_numpy(keep).to(data.device)
+        data2 = data[keep_idx]
+        targets2 = targets[keep_idx]
+        return data2, targets2, kept_ratio
 
     def create_model(self):
         local_model=None
@@ -131,18 +297,10 @@ class ImageHelper(Helper):
             xcenters = left + widths / 2
             r, g, b, _ = color
             text_color = 'white' if r * g * b < 0.5 else 'darkgrey'
-            # for y, (x, c) in enumerate(zip(xcenters, widths)):
-            #     plt.text(x, y, str(int(c)), ha='center', va='center',
-            #              color=text_color,fontsize='small')
             left += s[k]
-        plt.legend(ncol=20,loc='lower left',  bbox_to_anchor=(0, 1),fontsize=4) #
-        # plt.legend(ncol=len(vis_par), bbox_to_anchor=(0, 1),
-        #            loc='lower left', fontsize='small')
+        plt.legend(ncol=20,loc='lower left',  bbox_to_anchor=(0, 1),fontsize=4)
         plt.xlabel("Number of Images", fontsize=16)
-        # plt.ylabel("Label 0 ~ 199", fontsize=16)
-        # plt.yticks([])
         fig.tight_layout(pad=0.1)
-        # plt.ylabel("Label",fontsize='small')
         fig.savefig(self.folder_path+'/Num_Img_Dirichlet_Alpha{}.pdf'.format(alpha))
 
     def poison_test_dataset(self):
@@ -170,6 +328,7 @@ class ImageHelper(Helper):
                                             batch_size=self.params['batch_size'],
                                             sampler=torch.utils.data.sampler.SubsetRandomSampler(
                                                 poison_label_inds))
+
     def load_data(self):
         logger.info('Loading data')
         dataPath = './data'
@@ -193,22 +352,18 @@ class ImageHelper(Helper):
             self.train_dataset = datasets.MNIST('./data', train=True, download=True,
                                transform=transforms.Compose([
                                    transforms.ToTensor(),
-                                   # transforms.Normalize((0.1307,), (0.3081,))
                                ]))
             self.test_dataset = datasets.MNIST('./data', train=False, transform=transforms.Compose([
                     transforms.ToTensor(),
-                    # transforms.Normalize((0.1307,), (0.3081,))
                 ]))
         elif self.params['type'] == config.TYPE_TINYIMAGENET:
 
             _data_transforms = {
                 'train': transforms.Compose([
-                    # transforms.Resize(224),
                     transforms.RandomHorizontalFlip(),
                     transforms.ToTensor(),
                 ]),
                 'val': transforms.Compose([
-                    # transforms.Resize(224),
                     transforms.ToTensor(),
                 ]),
             }
@@ -246,15 +401,13 @@ class ImageHelper(Helper):
             self.participants_list = self.params['participants_namelist']
         else:
             self.participants_list = list(range(self.params['number_of_total_participants']))
-        # random.shuffle(self.participants_list)
         self.benign_namelist =list(set(self.participants_list) - set(self.advasarial_namelist))
+
+        # —— 注意：这里已移除“离线预筛除”的所有调用与逻辑，仅保留在线预筛除 ——
 
     def get_train(self, indices):
         """
         This method is used along with Dirichlet distribution
-        :param params:
-        :param indices:
-        :return:
         """
         train_loader = torch.utils.data.DataLoader(self.train_dataset,
                                            batch_size=self.params['batch_size'],
@@ -265,10 +418,6 @@ class ImageHelper(Helper):
     def get_train_old(self, all_range, model_no):
         """
         This method equally splits the dataset.
-        :param params:
-        :param all_range:
-        :param model_no:
-        :return:
         """
 
         data_len = int(len(self.train_dataset) / self.params['number_of_total_participants'])
@@ -300,8 +449,8 @@ class ImageHelper(Helper):
         images, targets = bptt
 
         poison_count= 0
-        new_images=images
-        new_targets=targets
+        new_images=images.clone()
+        new_targets=targets.clone()
 
         for index in range(0, len(images)):
             if evaluation: # poison all data when testing
@@ -318,6 +467,37 @@ class ImageHelper(Helper):
                     new_images[index] = images[index]
                     new_targets[index]= targets[index]
 
+        # ===== 仅保留“在线（batch 内）预筛除” =====
+        try:
+            self._prefilter__ensure_cfg()
+            apply_all = (self.prefilter_apply_to == 'all')
+            is_adv_round = (adversarial_index is not None and adversarial_index != -1)
+
+            if (not evaluation) and self.client_filter and (apply_all or is_adv_round):
+                B = new_images.size(0)
+                poison_k = min(self.params.get('poisoning_per_batch', 0), B)
+
+                if poison_k > 0:
+                    poisoned_imgs = new_images[:poison_k]
+                    with torch.no_grad():
+                        scores = self._prefilter__score_tensor_batch(poisoned_imgs)  # 越大越可疑
+                    keep_mask = (scores < self.prefilter_threshold)
+                    drop_mask = ~keep_mask
+                    drop_count = int(drop_mask.sum().item())
+
+                    if drop_count > 0:
+                        # 保留：通过筛的已注入样本 + 全部未注入样本
+                        keep_poison_idx = torch.nonzero(keep_mask, as_tuple=False).squeeze(1).tolist()
+                        keep_indices = keep_poison_idx + list(range(poison_k, B))
+                        new_images = new_images[keep_indices]
+                        new_targets = new_targets[keep_indices]
+                        poison_count = len(keep_poison_idx)
+                        print(f"[PREFILTER][IN-BATCH] drop {drop_count}/{poison_k} poisoned "
+                              f"at client {adversarial_index}")
+        except Exception as e:
+            print(f"[PREFILTER][IN-BATCH] WARNING: failed with error: {e}")
+        # ===== 在线预筛除结束 =====
+
         new_images = new_images.to(device)
         new_targets = new_targets.to(device).long()
         if evaluation:
@@ -325,29 +505,55 @@ class ImageHelper(Helper):
             new_targets.requires_grad_(False)
         return new_images,new_targets,poison_count
 
-    def add_pixel_pattern(self,ori_image,adversarial_index):
-        image = copy.deepcopy(ori_image)
-        poison_patterns= []
-        if adversarial_index==-1:
-            for i in range(0,self.params['trigger_num']):
-                poison_patterns = poison_patterns+ self.params[str(i) + '_poison_pattern']
-        else :
-            poison_patterns = self.params[str(adversarial_index) + '_poison_pattern']
-        if self.params['type'] == config.TYPE_CIFAR or self.params['type'] == config.TYPE_TINYIMAGENET:
-            for i in range(0,len(poison_patterns)):
-                pos = poison_patterns[i]
-                image[0][pos[0]][pos[1]] = 1
-                image[1][pos[0]][pos[1]] = 1
-                image[2][pos[0]][pos[1]] = 1
+    def add_pixel_pattern(self, image, adversarial_index):
+        """
+        在张量上写入“白点”触发：
+        - 若 train_dataset.transform 含 Normalize(mean,std)：写入 (1-mean)/std；
+        - 否则写入 1.0（[0,1] 像素域）。
+        支持 adversarial_index == -1：合并 0..trigger_num-1 的所有坐标。
+        """
+        img = image.clone()
 
+        # 1) 取坐标
+        if adversarial_index == -1:
+            coords = []
+            for i in range(self.params.get('trigger_num', 1)):
+                coords += self.params[f"{i}_poison_pattern"]
+        else:
+            coords = self.params[f"{adversarial_index}_poison_pattern"]
 
-        elif self.params['type'] == config.TYPE_MNIST:
+        # 2) 检测是否含 Normalize(mean,std)
+        def _find_norm(tfm):
+            if tfm is None:
+                return None
+            if isinstance(tfm, transforms.Normalize):
+                return (tfm.mean, tfm.std)
+            if hasattr(tfm, "transforms"):  # Compose
+                for s in tfm.transforms:
+                    r = _find_norm(s)
+                    if r is not None:
+                        return r
+            return None
 
-            for i in range(0, len(poison_patterns)):
-                pos = poison_patterns[i]
-                image[0][pos[0]][pos[1]] = 1
+        norm = _find_norm(getattr(getattr(self, "train_dataset", None), "transform", None))
 
-        return image
+        # 3) 写白点
+        C, H, W = img.shape
+        if norm is not None:
+            mean, std = norm
+            if not isinstance(mean, (list, tuple)): mean = [mean]*C
+            if not isinstance(std,  (list, tuple)): std  = [std]*C
+            for (x, y) in coords:
+                if 0 <= x < H and 0 <= y < W:
+                    for c in range(min(C, len(mean))):
+                        img[c, x, y] = (1.0 - float(mean[c])) / float(std[c])
+            return img  # 标准化域下不做 clamp
+        else:
+            for (x, y) in coords:
+                if 0 <= x < H and 0 <= y < W:
+                    img[:, x, y] = 1.0
+            return img.clamp_(0.0, 1.0)  # 未标准化时保证范围
+
 
 if __name__ == '__main__':
     np.random.seed(1)

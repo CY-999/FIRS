@@ -1,4 +1,9 @@
----
+# === 预筛除（client-side filter）开关及参数 ===
+client_filter: true                # 开启/关闭筛除
+prefilter_path: saved_models/prefilter/grid_best1.pth
+prefilter_threshold: 0.02            # 预测为“异常/可疑”的阈值（sigmoid 概率）
+prefilter_batch: 64                # 过滤打分时的 batch 大小
+prefilter_apply_to: poisoned        # 'poisoned' | 'all'：仅筛被投毒的客户端，或所有客户端
 type: mnist
 test_batch_size: 64
 lr: 0.1
@@ -12,8 +17,19 @@ internal_epochs: 1
 internal_poison_epochs: 10
 poisoning_per_batch: 20
 aggr_epoch_interval: 1 # aggregate every round
-# aggregation_methods Allowed values are: [ 'mean', 'geom_median','foolsgold']
+# aggregation_methods Allowed values are: [ 'mean', 'geom_median', 'foolsgold', 'fltrust', 'fldetector', 'leadfl', 'flip' ]
 aggregation_methods: 'mean'
+# FLDetector (paper default): median+MAD threshold
+fldetector_mad_k: 2.5
+
+# LEADFL (paper default): trust-weighted top-k
+leadfl_gamma: 1.0
+leadfl_keep_ratio: 0.7
+leadfl_weight_floor: 0.0001
+
+# FLIP (paper default): sign-flip correction + norm cap
+flip_cos_threshold: -0.05
+flip_max_norm_ratio: 2.0
 geom_median_maxiter: 10
 fg_use_memory: true
 participants_namelist: [0,1,2,3,4,5,6,7,8,9]

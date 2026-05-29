@@ -1,0 +1,17 @@
+tiny
+nohup python main.py --params utils/tiny_params_fldetector.yaml >> tiny_params_fldetector1.log 2>&1 &
+nohup python main.py --params utils/tiny_params_leadfl.yaml >> tiny_params_leadfl1.log 2>&1 &
+nohup python main.py --params utils/tiny_params_flip.yaml >> tiny_params_flip1.log 2>&1 &
+
+mnist
+nohup python main.py --params utils/mnist_params_fldetector.yaml >> mnist_params_fldetector1.log 2>&1 &
+nohup python main.py --params utils/mnist_params_leadfl.yaml >> mnist_params_leadfl1.log 2>&1 &
+nohup python main.py --params utils/mnist_params_flip.yaml >> mnist_params_flip1.log 2>&1 &
+
+
+cifar-10
+CUDA_VISIBLE_DEVICES=1 nohup python main.py --params utils/cifar_params_fldetector.yaml >> cifar_params_fldetector1.log 2>&1 &
+CUDA_VISIBLE_DEVICES=1 nohup python main.py --params utils/cifar_params_leadfl.yaml >> cifar_params_leadfl1.log 2>&1 &
+CUDA_VISIBLE_DEVICES=1 nohup python main.py --params utils/cifar_params_flip.yaml >> cifar_params_flip1.log 2>&1 &
+
+nohup python -m visdom.server -p 8102 >> visdom_8102.log 2>&1 &

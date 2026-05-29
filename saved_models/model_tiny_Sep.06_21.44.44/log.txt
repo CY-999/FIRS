@@ -1,0 +1,1281 @@
+current path: saved_models/model_tiny_Sep.06_21.44.44
+Loading data
+reading data done
+build_classes_dict done
+train loaders done
+get poison test loader
+load data done
+Loaded parameters from saved model: LR is 0.001 and current epoch is 21
+create model done
+Poisoned following participants: [0, 20, 74, 95]
+We use following environment for graphs:  tiny
+Server Epoch:21 choose agents : [0, 99, 43, 19, 95, 27, 17, 86, 20, 89].
+poison local model 0 index 0 
+poison_now
+Current lr: [0.001]
+___PoisonTrain Local_ResNet_18 ,  epoch  21, local model 0, internal_epoch   1,  Average loss: 0.0476, Accuracy: 655/1307 (50.1148%), train_poison_data_count: 170
+Current lr: [1e-05]
+___PoisonTrain Local_ResNet_18 ,  epoch  21, local model 0, internal_epoch   2,  Average loss: 0.0195, Accuracy: 932/1318 (70.7132%), train_poison_data_count: 181
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  21, local model 0, internal_epoch   3,  Average loss: 0.0146, Accuracy: 1003/1305 (76.8582%), train_poison_data_count: 168
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  21, local model 0, internal_epoch   4,  Average loss: 0.0136, Accuracy: 1024/1315 (77.8707%), train_poison_data_count: 178
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  21, local model 0, internal_epoch   5,  Average loss: 0.0136, Accuracy: 1023/1326 (77.1493%), train_poison_data_count: 189
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  21, local model 0, internal_epoch   6,  Average loss: 0.0127, Accuracy: 1025/1297 (79.0285%), train_poison_data_count: 160
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  21, local model 0, internal_epoch   7,  Average loss: 0.0121, Accuracy: 1044/1326 (78.7330%), train_poison_data_count: 189
+Current lr: [1.0000000000000002e-06]
+___PoisonTrain Local_ResNet_18 ,  epoch  21, local model 0, internal_epoch   8,  Average loss: 0.0116, Accuracy: 1060/1331 (79.6394%), train_poison_data_count: 194
+Current lr: [1e-05]
+___PoisonTrain Local_ResNet_18 ,  epoch  21, local model 0, internal_epoch   9,  Average loss: 0.0119, Accuracy: 1052/1330 (79.0977%), train_poison_data_count: 193
+Current lr: [1e-05]
+___PoisonTrain Local_ResNet_18 ,  epoch  21, local model 0, internal_epoch  10,  Average loss: 0.0111, Accuracy: 1074/1317 (81.5490%), train_poison_data_count: 180
+Global model norm: 86.31567359299527.
+Norm before scaling: 86.2937360804291. Distance: 1.396257544815593
+will scale.
+___Test Local_ResNet_18 poisoned: False, epoch: 21: Average loss: 3.3502, Accuracy: 3208/10000 (32.0800%)
+___Test Local_ResNet_18 poisoned: True, epoch: 21: Average loss: 2.1546, Accuracy: 3497/9950 (35.1457%)
+Scaling by  100
+Scaled Norm after poisoning: 162.39551929625398, distance: 139.62576236363046
+Total norm for 3 adversaries is: 162.39551929625398. distance: 139.62576236363046
+___Test Local_ResNet_18 poisoned: True, epoch: 21: Average loss: nan, Accuracy: 0/9950 (0.0000%)
+___Train Local_ResNet_18,  epoch  21, local model 99, internal_epoch   1,  Average loss: 0.0348, Accuracy: 436/773 (56.4036%)
+___Train Local_ResNet_18,  epoch  21, local model 99, internal_epoch   2,  Average loss: 0.0031, Accuracy: 730/773 (94.4373%)
+___Test Local_ResNet_18 poisoned: False, epoch: 21: Average loss: 4.3125, Accuracy: 2233/10000 (22.3300%)
+___Train Local_ResNet_18,  epoch  21, local model 43, internal_epoch   1,  Average loss: 0.0336, Accuracy: 497/946 (52.5370%)
+___Train Local_ResNet_18,  epoch  21, local model 43, internal_epoch   2,  Average loss: 0.0046, Accuracy: 862/946 (91.1205%)
+___Test Local_ResNet_18 poisoned: False, epoch: 21: Average loss: 3.3801, Accuracy: 3324/10000 (33.2400%)
+___Train Local_ResNet_18,  epoch  21, local model 19, internal_epoch   1,  Average loss: 0.0256, Accuracy: 676/1036 (65.2510%)
+___Train Local_ResNet_18,  epoch  21, local model 19, internal_epoch   2,  Average loss: 0.0029, Accuracy: 987/1036 (95.2703%)
+___Test Local_ResNet_18 poisoned: False, epoch: 21: Average loss: 5.4239, Accuracy: 1795/10000 (17.9500%)
+poison local model 95 index 3 
+___Train Local_ResNet_18,  epoch  21, local model 95, internal_epoch   1,  Average loss: 0.0575, Accuracy: 224/599 (37.3957%)
+___Train Local_ResNet_18,  epoch  21, local model 95, internal_epoch   2,  Average loss: 0.0106, Accuracy: 527/599 (87.9800%)
+___Test Local_ResNet_18 poisoned: False, epoch: 21: Average loss: 7.8565, Accuracy: 460/10000 (4.6000%)
+___Train Local_ResNet_18,  epoch  21, local model 27, internal_epoch   1,  Average loss: 0.0182, Accuracy: 1131/1587 (71.2665%)
+___Train Local_ResNet_18,  epoch  21, local model 27, internal_epoch   2,  Average loss: 0.0036, Accuracy: 1482/1587 (93.3837%)
+___Test Local_ResNet_18 poisoned: False, epoch: 21: Average loss: 3.1579, Accuracy: 3503/10000 (35.0300%)
+___Train Local_ResNet_18,  epoch  21, local model 17, internal_epoch   1,  Average loss: 0.0179, Accuracy: 1151/1574 (73.1258%)
+___Train Local_ResNet_18,  epoch  21, local model 17, internal_epoch   2,  Average loss: 0.0029, Accuracy: 1489/1574 (94.5997%)
+___Test Local_ResNet_18 poisoned: False, epoch: 21: Average loss: 3.7303, Accuracy: 3070/10000 (30.7000%)
+___Train Local_ResNet_18,  epoch  21, local model 86, internal_epoch   1,  Average loss: 0.0333, Accuracy: 537/1003 (53.5394%)
+___Train Local_ResNet_18,  epoch  21, local model 86, internal_epoch   2,  Average loss: 0.0052, Accuracy: 914/1003 (91.1266%)
+___Test Local_ResNet_18 poisoned: False, epoch: 21: Average loss: 3.1343, Accuracy: 3512/10000 (35.1200%)
+poison local model 20 index 1 
+___Train Local_ResNet_18,  epoch  21, local model 20, internal_epoch   1,  Average loss: 0.0338, Accuracy: 450/807 (55.7621%)
+___Train Local_ResNet_18,  epoch  21, local model 20, internal_epoch   2,  Average loss: 0.0052, Accuracy: 738/807 (91.4498%)
+___Test Local_ResNet_18 poisoned: False, epoch: 21: Average loss: 4.0199, Accuracy: 2233/10000 (22.3300%)
+___Train Local_ResNet_18,  epoch  21, local model 89, internal_epoch   1,  Average loss: 0.0302, Accuracy: 512/896 (57.1429%)
+___Train Local_ResNet_18,  epoch  21, local model 89, internal_epoch   2,  Average loss: 0.0059, Accuracy: 798/896 (89.0625%)
+___Test Local_ResNet_18 poisoned: False, epoch: 21: Average loss: 3.9990, Accuracy: 2564/10000 (25.6400%)
+time spent on training: 163.507395029068
+[foolsgold agg] training data poison_ratio: 0.2583981780223951  data num: [1317, 773, 946, 1036, 599, 1587, 1574, 1003, 807, 896]
+[foolsgold agg] considering poison per batch poison_fraction: 0.08074943063199848
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 21: Average loss: 1.7762, Accuracy: 5638/10000 (56.3800%)
+___Test Target_ResNet_18 poisoned: True, epoch: 21: Average loss: 11.0456, Accuracy: 12/9950 (0.1206%)
+Done in 226.83166003227234 sec.
+Server Epoch:22 choose agents : [77, 12, 53, 42, 31, 33, 39, 20, 97, 58].
+___Train Local_ResNet_18,  epoch  22, local model 77, internal_epoch   1,  Average loss: 0.0190, Accuracy: 967/1340 (72.1642%)
+___Train Local_ResNet_18,  epoch  22, local model 77, internal_epoch   2,  Average loss: 0.0022, Accuracy: 1291/1340 (96.3433%)
+___Test Local_ResNet_18 poisoned: False, epoch: 22: Average loss: 3.4572, Accuracy: 3094/10000 (30.9400%)
+___Train Local_ResNet_18,  epoch  22, local model 12, internal_epoch   1,  Average loss: 0.0513, Accuracy: 103/338 (30.4734%)
+___Train Local_ResNet_18,  epoch  22, local model 12, internal_epoch   2,  Average loss: 0.0118, Accuracy: 276/338 (81.6568%)
+___Test Local_ResNet_18 poisoned: False, epoch: 22: Average loss: 2.5246, Accuracy: 4361/10000 (43.6100%)
+___Train Local_ResNet_18,  epoch  22, local model 53, internal_epoch   1,  Average loss: 0.0396, Accuracy: 400/813 (49.2005%)
+___Train Local_ResNet_18,  epoch  22, local model 53, internal_epoch   2,  Average loss: 0.0053, Accuracy: 739/813 (90.8979%)
+___Test Local_ResNet_18 poisoned: False, epoch: 22: Average loss: 7.3060, Accuracy: 620/10000 (6.2000%)
+___Train Local_ResNet_18,  epoch  22, local model 42, internal_epoch   1,  Average loss: 0.0163, Accuracy: 1030/1372 (75.0729%)
+___Train Local_ResNet_18,  epoch  22, local model 42, internal_epoch   2,  Average loss: 0.0020, Accuracy: 1320/1372 (96.2099%)
+___Test Local_ResNet_18 poisoned: False, epoch: 22: Average loss: 3.1406, Accuracy: 3540/10000 (35.4000%)
+___Train Local_ResNet_18,  epoch  22, local model 31, internal_epoch   1,  Average loss: 0.0529, Accuracy: 139/460 (30.2174%)
+___Train Local_ResNet_18,  epoch  22, local model 31, internal_epoch   2,  Average loss: 0.0082, Accuracy: 409/460 (88.9130%)
+___Test Local_ResNet_18 poisoned: False, epoch: 22: Average loss: 3.4103, Accuracy: 3141/10000 (31.4100%)
+___Train Local_ResNet_18,  epoch  22, local model 33, internal_epoch   1,  Average loss: 0.0497, Accuracy: 198/515 (38.4466%)
+___Train Local_ResNet_18,  epoch  22, local model 33, internal_epoch   2,  Average loss: 0.0119, Accuracy: 434/515 (84.2718%)
+___Test Local_ResNet_18 poisoned: False, epoch: 22: Average loss: 2.7939, Accuracy: 4085/10000 (40.8500%)
+___Train Local_ResNet_18,  epoch  22, local model 39, internal_epoch   1,  Average loss: 0.0286, Accuracy: 611/1013 (60.3159%)
+___Train Local_ResNet_18,  epoch  22, local model 39, internal_epoch   2,  Average loss: 0.0031, Accuracy: 958/1013 (94.5706%)
+___Test Local_ResNet_18 poisoned: False, epoch: 22: Average loss: 4.3414, Accuracy: 2274/10000 (22.7400%)
+poison local model 20 index 1 
+___Train Local_ResNet_18,  epoch  22, local model 20, internal_epoch   1,  Average loss: 0.0333, Accuracy: 454/807 (56.2577%)
+___Train Local_ResNet_18,  epoch  22, local model 20, internal_epoch   2,  Average loss: 0.0053, Accuracy: 735/807 (91.0781%)
+___Test Local_ResNet_18 poisoned: False, epoch: 22: Average loss: 4.0792, Accuracy: 2210/10000 (22.1000%)
+___Train Local_ResNet_18,  epoch  22, local model 97, internal_epoch   1,  Average loss: 0.0218, Accuracy: 823/1213 (67.8483%)
+___Train Local_ResNet_18,  epoch  22, local model 97, internal_epoch   2,  Average loss: 0.0029, Accuracy: 1149/1213 (94.7238%)
+___Test Local_ResNet_18 poisoned: False, epoch: 22: Average loss: 3.7699, Accuracy: 2815/10000 (28.1500%)
+___Train Local_ResNet_18,  epoch  22, local model 58, internal_epoch   1,  Average loss: 0.0335, Accuracy: 419/803 (52.1793%)
+___Train Local_ResNet_18,  epoch  22, local model 58, internal_epoch   2,  Average loss: 0.0066, Accuracy: 695/803 (86.5504%)
+___Test Local_ResNet_18 poisoned: False, epoch: 22: Average loss: 3.6488, Accuracy: 2992/10000 (29.9200%)
+time spent on training: 69.03946590423584
+[foolsgold agg] training data poison_ratio: 0.09303666128660364  data num: [1340, 338, 813, 1372, 460, 515, 1013, 807, 1213, 803]
+[foolsgold agg] considering poison per batch poison_fraction: 0.029073956652063637
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 22: Average loss: 1.7763, Accuracy: 5638/10000 (56.3800%)
+___Test Target_ResNet_18 poisoned: True, epoch: 22: Average loss: 11.0461, Accuracy: 12/9950 (0.1206%)
+Done in 134.4324553012848 sec.
+Server Epoch:23 choose agents : [20, 80, 5, 8, 66, 75, 14, 48, 84, 94].
+poison local model 20 index 1 
+poison_now
+Current lr: [0.001]
+___PoisonTrain Local_ResNet_18 ,  epoch  23, local model 20, internal_epoch   1,  Average loss: 0.0628, Accuracy: 285/666 (42.7928%), train_poison_data_count: 119
+Current lr: [1e-05]
+___PoisonTrain Local_ResNet_18 ,  epoch  23, local model 20, internal_epoch   2,  Average loss: 0.0239, Accuracy: 490/666 (73.5736%), train_poison_data_count: 119
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  23, local model 20, internal_epoch   3,  Average loss: 0.0181, Accuracy: 469/676 (69.3787%), train_poison_data_count: 129
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  23, local model 20, internal_epoch   4,  Average loss: 0.0178, Accuracy: 482/671 (71.8331%), train_poison_data_count: 124
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  23, local model 20, internal_epoch   5,  Average loss: 0.0146, Accuracy: 505/680 (74.2647%), train_poison_data_count: 133
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  23, local model 20, internal_epoch   6,  Average loss: 0.0156, Accuracy: 486/672 (72.3214%), train_poison_data_count: 125
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  23, local model 20, internal_epoch   7,  Average loss: 0.0123, Accuracy: 525/664 (79.0663%), train_poison_data_count: 117
+Current lr: [1.0000000000000002e-06]
+___PoisonTrain Local_ResNet_18 ,  epoch  23, local model 20, internal_epoch   8,  Average loss: 0.0131, Accuracy: 518/675 (76.7407%), train_poison_data_count: 128
+Current lr: [1e-05]
+___PoisonTrain Local_ResNet_18 ,  epoch  23, local model 20, internal_epoch   9,  Average loss: 0.0127, Accuracy: 526/688 (76.4535%), train_poison_data_count: 141
+Current lr: [1e-05]
+___PoisonTrain Local_ResNet_18 ,  epoch  23, local model 20, internal_epoch  10,  Average loss: 0.0110, Accuracy: 547/674 (81.1573%), train_poison_data_count: 127
+Global model norm: 86.31553782670012.
+Norm before scaling: 86.30518218888278. Distance: 1.0682505215662088
+will scale.
+___Test Local_ResNet_18 poisoned: False, epoch: 23: Average loss: 3.4449, Accuracy: 2890/10000 (28.9000%)
+___Test Local_ResNet_18 poisoned: True, epoch: 23: Average loss: 1.6187, Accuracy: 5262/9950 (52.8844%)
+Scaling by  100
+Scaled Norm after poisoning: 136.26862688041953, distance: 106.82504771968277
+Total norm for 1 adversaries is: 136.26862688041953. distance: 106.82504771968277
+___Test Local_ResNet_18 poisoned: True, epoch: 23: Average loss: nan, Accuracy: 0/9950 (0.0000%)
+___Train Local_ResNet_18,  epoch  23, local model 80, internal_epoch   1,  Average loss: 0.0426, Accuracy: 288/682 (42.2287%)
+___Train Local_ResNet_18,  epoch  23, local model 80, internal_epoch   2,  Average loss: 0.0056, Accuracy: 629/682 (92.2287%)
+___Test Local_ResNet_18 poisoned: False, epoch: 23: Average loss: 3.4140, Accuracy: 3311/10000 (33.1100%)
+___Train Local_ResNet_18,  epoch  23, local model 5, internal_epoch   1,  Average loss: 0.0129, Accuracy: 1304/1628 (80.0983%)
+___Train Local_ResNet_18,  epoch  23, local model 5, internal_epoch   2,  Average loss: 0.0014, Accuracy: 1589/1628 (97.6044%)
+___Test Local_ResNet_18 poisoned: False, epoch: 23: Average loss: 3.0151, Accuracy: 3827/10000 (38.2700%)
+___Train Local_ResNet_18,  epoch  23, local model 8, internal_epoch   1,  Average loss: 0.0190, Accuracy: 1055/1513 (69.7290%)
+___Train Local_ResNet_18,  epoch  23, local model 8, internal_epoch   2,  Average loss: 0.0043, Accuracy: 1398/1513 (92.3992%)
+___Test Local_ResNet_18 poisoned: False, epoch: 23: Average loss: 2.9293, Accuracy: 3767/10000 (37.6700%)
+___Train Local_ResNet_18,  epoch  23, local model 66, internal_epoch   1,  Average loss: 0.0159, Accuracy: 1035/1402 (73.8231%)
+___Train Local_ResNet_18,  epoch  23, local model 66, internal_epoch   2,  Average loss: 0.0040, Accuracy: 1292/1402 (92.1541%)
+___Test Local_ResNet_18 poisoned: False, epoch: 23: Average loss: 2.7647, Accuracy: 3924/10000 (39.2400%)
+___Train Local_ResNet_18,  epoch  23, local model 75, internal_epoch   1,  Average loss: 0.0307, Accuracy: 441/776 (56.8299%)
+___Train Local_ResNet_18,  epoch  23, local model 75, internal_epoch   2,  Average loss: 0.0050, Accuracy: 714/776 (92.0103%)
+___Test Local_ResNet_18 poisoned: False, epoch: 23: Average loss: 4.5572, Accuracy: 2230/10000 (22.3000%)
+___Train Local_ResNet_18,  epoch  23, local model 14, internal_epoch   1,  Average loss: 0.0244, Accuracy: 651/1013 (64.2646%)
+___Train Local_ResNet_18,  epoch  23, local model 14, internal_epoch   2,  Average loss: 0.0037, Accuracy: 945/1013 (93.2873%)
+___Test Local_ResNet_18 poisoned: False, epoch: 23: Average loss: 3.3202, Accuracy: 3344/10000 (33.4400%)
+___Train Local_ResNet_18,  epoch  23, local model 48, internal_epoch   1,  Average loss: 0.0389, Accuracy: 266/631 (42.1553%)
+___Train Local_ResNet_18,  epoch  23, local model 48, internal_epoch   2,  Average loss: 0.0082, Accuracy: 552/631 (87.4802%)
+___Test Local_ResNet_18 poisoned: False, epoch: 23: Average loss: 2.5871, Accuracy: 4230/10000 (42.3000%)
+___Train Local_ResNet_18,  epoch  23, local model 84, internal_epoch   1,  Average loss: 0.0194, Accuracy: 836/1190 (70.2521%)
+___Train Local_ResNet_18,  epoch  23, local model 84, internal_epoch   2,  Average loss: 0.0023, Accuracy: 1145/1190 (96.2185%)
+___Test Local_ResNet_18 poisoned: False, epoch: 23: Average loss: 3.3330, Accuracy: 3366/10000 (33.6600%)
+___Train Local_ResNet_18,  epoch  23, local model 94, internal_epoch   1,  Average loss: 0.0153, Accuracy: 1274/1662 (76.6546%)
+___Train Local_ResNet_18,  epoch  23, local model 94, internal_epoch   2,  Average loss: 0.0025, Accuracy: 1591/1662 (95.7280%)
+___Test Local_ResNet_18 poisoned: False, epoch: 23: Average loss: 2.7698, Accuracy: 3944/10000 (39.4400%)
+time spent on training: 128.28659009933472
+[foolsgold agg] training data poison_ratio: 0.06033479545251096  data num: [674, 682, 1628, 1513, 1402, 776, 1013, 631, 1190, 1662]
+[foolsgold agg] considering poison per batch poison_fraction: 0.018854623578909675
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 23: Average loss: 1.7760, Accuracy: 5636/10000 (56.3600%)
+___Test Target_ResNet_18 poisoned: True, epoch: 23: Average loss: 11.0398, Accuracy: 12/9950 (0.1206%)
+Done in 195.83419632911682 sec.
+Server Epoch:24 choose agents : [39, 63, 67, 70, 13, 56, 44, 96, 17, 25].
+___Train Local_ResNet_18,  epoch  24, local model 39, internal_epoch   1,  Average loss: 0.0273, Accuracy: 632/1013 (62.3889%)
+___Train Local_ResNet_18,  epoch  24, local model 39, internal_epoch   2,  Average loss: 0.0030, Accuracy: 959/1013 (94.6693%)
+___Test Local_ResNet_18 poisoned: False, epoch: 24: Average loss: 4.1241, Accuracy: 2430/10000 (24.3000%)
+___Train Local_ResNet_18,  epoch  24, local model 63, internal_epoch   1,  Average loss: 0.0338, Accuracy: 493/888 (55.5180%)
+___Train Local_ResNet_18,  epoch  24, local model 63, internal_epoch   2,  Average loss: 0.0030, Accuracy: 844/888 (95.0450%)
+___Test Local_ResNet_18 poisoned: False, epoch: 24: Average loss: 4.9834, Accuracy: 1806/10000 (18.0600%)
+___Train Local_ResNet_18,  epoch  24, local model 67, internal_epoch   1,  Average loss: 0.0502, Accuracy: 148/426 (34.7418%)
+___Train Local_ResNet_18,  epoch  24, local model 67, internal_epoch   2,  Average loss: 0.0102, Accuracy: 370/426 (86.8545%)
+___Test Local_ResNet_18 poisoned: False, epoch: 24: Average loss: 2.5559, Accuracy: 4224/10000 (42.2400%)
+___Train Local_ResNet_18,  epoch  24, local model 70, internal_epoch   1,  Average loss: 0.0167, Accuracy: 1047/1418 (73.8364%)
+___Train Local_ResNet_18,  epoch  24, local model 70, internal_epoch   2,  Average loss: 0.0034, Accuracy: 1333/1418 (94.0056%)
+___Test Local_ResNet_18 poisoned: False, epoch: 24: Average loss: 3.0626, Accuracy: 3527/10000 (35.2700%)
+___Train Local_ResNet_18,  epoch  24, local model 13, internal_epoch   1,  Average loss: 0.0160, Accuracy: 1260/1645 (76.5957%)
+___Train Local_ResNet_18,  epoch  24, local model 13, internal_epoch   2,  Average loss: 0.0029, Accuracy: 1570/1645 (95.4407%)
+___Test Local_ResNet_18 poisoned: False, epoch: 24: Average loss: 2.6895, Accuracy: 4045/10000 (40.4500%)
+___Train Local_ResNet_18,  epoch  24, local model 56, internal_epoch   1,  Average loss: 0.0572, Accuracy: 46/186 (24.7312%)
+___Train Local_ResNet_18,  epoch  24, local model 56, internal_epoch   2,  Average loss: 0.0357, Accuracy: 80/186 (43.0108%)
+___Test Local_ResNet_18 poisoned: False, epoch: 24: Average loss: 1.8654, Accuracy: 5467/10000 (54.6700%)
+___Train Local_ResNet_18,  epoch  24, local model 44, internal_epoch   1,  Average loss: 0.0152, Accuracy: 1318/1750 (75.3143%)
+___Train Local_ResNet_18,  epoch  24, local model 44, internal_epoch   2,  Average loss: 0.0031, Accuracy: 1658/1750 (94.7429%)
+___Test Local_ResNet_18 poisoned: False, epoch: 24: Average loss: 2.8681, Accuracy: 3995/10000 (39.9500%)
+___Train Local_ResNet_18,  epoch  24, local model 96, internal_epoch   1,  Average loss: 0.0561, Accuracy: 88/311 (28.2958%)
+___Train Local_ResNet_18,  epoch  24, local model 96, internal_epoch   2,  Average loss: 0.0239, Accuracy: 205/311 (65.9164%)
+___Test Local_ResNet_18 poisoned: False, epoch: 24: Average loss: 2.0751, Accuracy: 5024/10000 (50.2400%)
+___Train Local_ResNet_18,  epoch  24, local model 17, internal_epoch   1,  Average loss: 0.0170, Accuracy: 1155/1574 (73.3799%)
+___Train Local_ResNet_18,  epoch  24, local model 17, internal_epoch   2,  Average loss: 0.0031, Accuracy: 1485/1574 (94.3456%)
+___Test Local_ResNet_18 poisoned: False, epoch: 24: Average loss: 3.6898, Accuracy: 3144/10000 (31.4400%)
+___Train Local_ResNet_18,  epoch  24, local model 25, internal_epoch   1,  Average loss: 0.0426, Accuracy: 332/690 (48.1159%)
+___Train Local_ResNet_18,  epoch  24, local model 25, internal_epoch   2,  Average loss: 0.0041, Accuracy: 646/690 (93.6232%)
+___Test Local_ResNet_18 poisoned: False, epoch: 24: Average loss: 6.7785, Accuracy: 892/10000 (8.9200%)
+time spent on training: 63.951268672943115
+[foolsgold agg] training data poison_ratio: 0.0  data num: [1013, 888, 426, 1418, 1645, 186, 1750, 311, 1574, 690]
+[foolsgold agg] considering poison per batch poison_fraction: 0.0
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 24: Average loss: 1.7760, Accuracy: 5639/10000 (56.3900%)
+___Test Target_ResNet_18 poisoned: True, epoch: 24: Average loss: 11.0389, Accuracy: 12/9950 (0.1206%)
+Done in 129.09933996200562 sec.
+Server Epoch:25 choose agents : [74, 82, 35, 44, 69, 32, 36, 57, 24, 61].
+poison local model 74 index 2 
+poison_now
+Current lr: [0.001]
+___PoisonTrain Local_ResNet_18 ,  epoch  25, local model 74, internal_epoch   1,  Average loss: 0.0435, Accuracy: 727/1261 (57.6527%), train_poison_data_count: 205
+Current lr: [1e-05]
+___PoisonTrain Local_ResNet_18 ,  epoch  25, local model 74, internal_epoch   2,  Average loss: 0.0146, Accuracy: 954/1257 (75.8950%), train_poison_data_count: 201
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  25, local model 74, internal_epoch   3,  Average loss: 0.0105, Accuracy: 1050/1245 (84.3373%), train_poison_data_count: 189
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  25, local model 74, internal_epoch   4,  Average loss: 0.0099, Accuracy: 1057/1244 (84.9678%), train_poison_data_count: 188
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  25, local model 74, internal_epoch   5,  Average loss: 0.0097, Accuracy: 1083/1274 (85.0078%), train_poison_data_count: 218
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  25, local model 74, internal_epoch   6,  Average loss: 0.0104, Accuracy: 1067/1249 (85.4283%), train_poison_data_count: 193
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  25, local model 74, internal_epoch   7,  Average loss: 0.0083, Accuracy: 1125/1254 (89.7129%), train_poison_data_count: 198
+Current lr: [1.0000000000000002e-06]
+___PoisonTrain Local_ResNet_18 ,  epoch  25, local model 74, internal_epoch   8,  Average loss: 0.0085, Accuracy: 1118/1238 (90.3069%), train_poison_data_count: 182
+Current lr: [1e-05]
+___PoisonTrain Local_ResNet_18 ,  epoch  25, local model 74, internal_epoch   9,  Average loss: 0.0091, Accuracy: 1115/1268 (87.9338%), train_poison_data_count: 212
+Current lr: [1e-05]
+___PoisonTrain Local_ResNet_18 ,  epoch  25, local model 74, internal_epoch  10,  Average loss: 0.0083, Accuracy: 1116/1264 (88.2911%), train_poison_data_count: 208
+Global model norm: 86.31541620254606.
+Norm before scaling: 86.29530343263907. Distance: 1.4994838144332583
+will scale.
+___Test Local_ResNet_18 poisoned: False, epoch: 25: Average loss: 4.2563, Accuracy: 2322/10000 (23.2200%)
+___Test Local_ResNet_18 poisoned: True, epoch: 25: Average loss: 1.2722, Accuracy: 5628/9950 (56.5628%)
+Scaling by  100
+Scaled Norm after poisoning: 171.35562436056776, distance: 149.94836350807566
+Total norm for 1 adversaries is: 171.35562436056776. distance: 149.94836350807566
+___Test Local_ResNet_18 poisoned: True, epoch: 25: Average loss: nan, Accuracy: 0/9950 (0.0000%)
+___Train Local_ResNet_18,  epoch  25, local model 82, internal_epoch   1,  Average loss: 0.0389, Accuracy: 216/500 (43.2000%)
+___Train Local_ResNet_18,  epoch  25, local model 82, internal_epoch   2,  Average loss: 0.0093, Accuracy: 433/500 (86.6000%)
+___Test Local_ResNet_18 poisoned: False, epoch: 25: Average loss: 2.5623, Accuracy: 4440/10000 (44.4000%)
+___Train Local_ResNet_18,  epoch  25, local model 35, internal_epoch   1,  Average loss: 0.0652, Accuracy: 71/271 (26.1993%)
+___Train Local_ResNet_18,  epoch  25, local model 35, internal_epoch   2,  Average loss: 0.0223, Accuracy: 189/271 (69.7417%)
+___Test Local_ResNet_18 poisoned: False, epoch: 25: Average loss: 2.1634, Accuracy: 4954/10000 (49.5400%)
+___Train Local_ResNet_18,  epoch  25, local model 44, internal_epoch   1,  Average loss: 0.0159, Accuracy: 1307/1750 (74.6857%)
+___Train Local_ResNet_18,  epoch  25, local model 44, internal_epoch   2,  Average loss: 0.0029, Accuracy: 1655/1750 (94.5714%)
+___Test Local_ResNet_18 poisoned: False, epoch: 25: Average loss: 2.8419, Accuracy: 4031/10000 (40.3100%)
+___Train Local_ResNet_18,  epoch  25, local model 69, internal_epoch   1,  Average loss: 0.0565, Accuracy: 192/590 (32.5424%)
+___Train Local_ResNet_18,  epoch  25, local model 69, internal_epoch   2,  Average loss: 0.0111, Accuracy: 499/590 (84.5763%)
+___Test Local_ResNet_18 poisoned: False, epoch: 25: Average loss: 6.7395, Accuracy: 787/10000 (7.8700%)
+___Train Local_ResNet_18,  epoch  25, local model 32, internal_epoch   1,  Average loss: 0.0356, Accuracy: 372/735 (50.6122%)
+___Train Local_ResNet_18,  epoch  25, local model 32, internal_epoch   2,  Average loss: 0.0020, Accuracy: 715/735 (97.2789%)
+___Test Local_ResNet_18 poisoned: False, epoch: 25: Average loss: 4.8185, Accuracy: 1981/10000 (19.8100%)
+___Train Local_ResNet_18,  epoch  25, local model 36, internal_epoch   1,  Average loss: 0.0409, Accuracy: 163/408 (39.9510%)
+___Train Local_ResNet_18,  epoch  25, local model 36, internal_epoch   2,  Average loss: 0.0089, Accuracy: 349/408 (85.5392%)
+___Test Local_ResNet_18 poisoned: False, epoch: 25: Average loss: 2.6586, Accuracy: 4129/10000 (41.2900%)
+___Train Local_ResNet_18,  epoch  25, local model 57, internal_epoch   1,  Average loss: 0.0294, Accuracy: 703/1154 (60.9185%)
+___Train Local_ResNet_18,  epoch  25, local model 57, internal_epoch   2,  Average loss: 0.0039, Accuracy: 1066/1154 (92.3744%)
+___Test Local_ResNet_18 poisoned: False, epoch: 25: Average loss: 4.4010, Accuracy: 2398/10000 (23.9800%)
+___Train Local_ResNet_18,  epoch  25, local model 24, internal_epoch   1,  Average loss: 0.0649, Accuracy: 59/312 (18.9103%)
+___Train Local_ResNet_18,  epoch  25, local model 24, internal_epoch   2,  Average loss: 0.0202, Accuracy: 215/312 (68.9103%)
+___Test Local_ResNet_18 poisoned: False, epoch: 25: Average loss: 2.5578, Accuracy: 4395/10000 (43.9500%)
+___Train Local_ResNet_18,  epoch  25, local model 61, internal_epoch   1,  Average loss: 0.0971, Accuracy: 18/85 (21.1765%)
+___Train Local_ResNet_18,  epoch  25, local model 61, internal_epoch   2,  Average loss: 0.0808, Accuracy: 27/85 (31.7647%)
+___Test Local_ResNet_18 poisoned: False, epoch: 25: Average loss: 1.8363, Accuracy: 5534/10000 (55.3400%)
+time spent on training: 134.12397241592407
+[foolsgold agg] training data poison_ratio: 0.17880888385910312  data num: [1264, 500, 271, 1750, 590, 735, 408, 1154, 312, 85]
+[foolsgold agg] considering poison per batch poison_fraction: 0.055877776205969724
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 25: Average loss: 1.7761, Accuracy: 5637/10000 (56.3700%)
+___Test Target_ResNet_18 poisoned: True, epoch: 25: Average loss: 11.0091, Accuracy: 13/9950 (0.1307%)
+Done in 197.6827986240387 sec.
+Server Epoch:26 choose agents : [8, 46, 60, 61, 27, 72, 63, 0, 56, 11].
+___Train Local_ResNet_18,  epoch  26, local model 8, internal_epoch   1,  Average loss: 0.0183, Accuracy: 1075/1513 (71.0509%)
+___Train Local_ResNet_18,  epoch  26, local model 8, internal_epoch   2,  Average loss: 0.0041, Accuracy: 1396/1513 (92.2670%)
+___Test Local_ResNet_18 poisoned: False, epoch: 26: Average loss: 2.8858, Accuracy: 3885/10000 (38.8500%)
+___Train Local_ResNet_18,  epoch  26, local model 46, internal_epoch   1,  Average loss: 0.0152, Accuracy: 1475/1904 (77.4685%)
+___Train Local_ResNet_18,  epoch  26, local model 46, internal_epoch   2,  Average loss: 0.0021, Accuracy: 1833/1904 (96.2710%)
+___Test Local_ResNet_18 poisoned: False, epoch: 26: Average loss: 3.0293, Accuracy: 3567/10000 (35.6700%)
+___Train Local_ResNet_18,  epoch  26, local model 60, internal_epoch   1,  Average loss: 0.0152, Accuracy: 1708/2227 (76.6951%)
+___Train Local_ResNet_18,  epoch  26, local model 60, internal_epoch   2,  Average loss: 0.0022, Accuracy: 2133/2227 (95.7791%)
+___Test Local_ResNet_18 poisoned: False, epoch: 26: Average loss: 3.2052, Accuracy: 3439/10000 (34.3900%)
+___Train Local_ResNet_18,  epoch  26, local model 61, internal_epoch   1,  Average loss: 0.0904, Accuracy: 18/85 (21.1765%)
+___Train Local_ResNet_18,  epoch  26, local model 61, internal_epoch   2,  Average loss: 0.0843, Accuracy: 26/85 (30.5882%)
+___Test Local_ResNet_18 poisoned: False, epoch: 26: Average loss: 1.8243, Accuracy: 5577/10000 (55.7700%)
+___Train Local_ResNet_18,  epoch  26, local model 27, internal_epoch   1,  Average loss: 0.0177, Accuracy: 1140/1587 (71.8336%)
+___Train Local_ResNet_18,  epoch  26, local model 27, internal_epoch   2,  Average loss: 0.0037, Accuracy: 1472/1587 (92.7536%)
+___Test Local_ResNet_18 poisoned: False, epoch: 26: Average loss: 3.2425, Accuracy: 3434/10000 (34.3400%)
+___Train Local_ResNet_18,  epoch  26, local model 72, internal_epoch   1,  Average loss: 0.0248, Accuracy: 801/1241 (64.5447%)
+___Train Local_ResNet_18,  epoch  26, local model 72, internal_epoch   2,  Average loss: 0.0049, Accuracy: 1130/1241 (91.0556%)
+___Test Local_ResNet_18 poisoned: False, epoch: 26: Average loss: 3.1462, Accuracy: 3624/10000 (36.2400%)
+___Train Local_ResNet_18,  epoch  26, local model 63, internal_epoch   1,  Average loss: 0.0333, Accuracy: 481/888 (54.1667%)
+___Train Local_ResNet_18,  epoch  26, local model 63, internal_epoch   2,  Average loss: 0.0029, Accuracy: 846/888 (95.2703%)
+___Test Local_ResNet_18 poisoned: False, epoch: 26: Average loss: 5.0382, Accuracy: 1752/10000 (17.5200%)
+poison local model 0 index 0 
+___Train Local_ResNet_18,  epoch  26, local model 0, internal_epoch   1,  Average loss: 0.0239, Accuracy: 1056/1657 (63.7296%)
+___Train Local_ResNet_18,  epoch  26, local model 0, internal_epoch   2,  Average loss: 0.0059, Accuracy: 1451/1657 (87.5679%)
+___Test Local_ResNet_18 poisoned: False, epoch: 26: Average loss: 3.2563, Accuracy: 3432/10000 (34.3200%)
+___Train Local_ResNet_18,  epoch  26, local model 56, internal_epoch   1,  Average loss: 0.0577, Accuracy: 45/186 (24.1935%)
+___Train Local_ResNet_18,  epoch  26, local model 56, internal_epoch   2,  Average loss: 0.0355, Accuracy: 85/186 (45.6989%)
+___Test Local_ResNet_18 poisoned: False, epoch: 26: Average loss: 1.8574, Accuracy: 5509/10000 (55.0900%)
+___Train Local_ResNet_18,  epoch  26, local model 11, internal_epoch   1,  Average loss: 0.0381, Accuracy: 369/712 (51.8258%)
+___Train Local_ResNet_18,  epoch  26, local model 11, internal_epoch   2,  Average loss: 0.0047, Accuracy: 647/712 (90.8708%)
+___Test Local_ResNet_18 poisoned: False, epoch: 26: Average loss: 5.6383, Accuracy: 1405/10000 (14.0500%)
+time spent on training: 72.59107732772827
+[foolsgold agg] training data poison_ratio: 0.13808333333333334  data num: [1513, 1904, 2227, 85, 1587, 1241, 888, 1657, 186, 712]
+[foolsgold agg] considering poison per batch poison_fraction: 0.04315104166666667
+[foolsgold agg] wv: [0. 1. 1. 1. 1. 0. 0. 1. 0. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 26: Average loss: 1.7759, Accuracy: 5642/10000 (56.4200%)
+___Test Target_ResNet_18 poisoned: True, epoch: 26: Average loss: 11.0064, Accuracy: 13/9950 (0.1307%)
+Done in 137.4680302143097 sec.
+Server Epoch:27 choose agents : [95, 71, 68, 82, 96, 53, 28, 20, 37, 51].
+poison local model 95 index 3 
+poison_now
+Current lr: [0.001]
+___PoisonTrain Local_ResNet_18 ,  epoch  27, local model 95, internal_epoch   1,  Average loss: 0.0917, Accuracy: 103/551 (18.6933%), train_poison_data_count: 152
+Current lr: [1e-05]
+___PoisonTrain Local_ResNet_18 ,  epoch  27, local model 95, internal_epoch   2,  Average loss: 0.0240, Accuracy: 344/542 (63.4686%), train_poison_data_count: 143
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  27, local model 95, internal_epoch   3,  Average loss: 0.0210, Accuracy: 343/561 (61.1408%), train_poison_data_count: 162
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  27, local model 95, internal_epoch   4,  Average loss: 0.0190, Accuracy: 356/545 (65.3211%), train_poison_data_count: 146
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  27, local model 95, internal_epoch   5,  Average loss: 0.0187, Accuracy: 381/551 (69.1470%), train_poison_data_count: 152
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  27, local model 95, internal_epoch   6,  Average loss: 0.0142, Accuracy: 419/550 (76.1818%), train_poison_data_count: 151
+Current lr: [0.0001]
+___PoisonTrain Local_ResNet_18 ,  epoch  27, local model 95, internal_epoch   7,  Average loss: 0.0140, Accuracy: 412/552 (74.6377%), train_poison_data_count: 153
+Current lr: [1.0000000000000002e-06]
+___PoisonTrain Local_ResNet_18 ,  epoch  27, local model 95, internal_epoch   8,  Average loss: 0.0127, Accuracy: 423/553 (76.4919%), train_poison_data_count: 154
+Current lr: [1e-05]
+___PoisonTrain Local_ResNet_18 ,  epoch  27, local model 95, internal_epoch   9,  Average loss: 0.0111, Accuracy: 431/557 (77.3788%), train_poison_data_count: 158
+Current lr: [1e-05]
+___PoisonTrain Local_ResNet_18 ,  epoch  27, local model 95, internal_epoch  10,  Average loss: 0.0113, Accuracy: 431/549 (78.5064%), train_poison_data_count: 150
+Global model norm: 86.31528892127106.
+Norm before scaling: 86.30695300332847. Distance: 1.0916624583583021
+will scale.
+___Test Local_ResNet_18 poisoned: False, epoch: 27: Average loss: 5.3257, Accuracy: 1394/10000 (13.9400%)
+___Test Local_ResNet_18 poisoned: True, epoch: 27: Average loss: 0.8032, Accuracy: 7096/9950 (71.3166%)
+Scaling by  100
+Scaled Norm after poisoning: 138.21888070873314, distance: 109.1662472161153
+Total norm for 2 adversaries is: 138.21888070873314. distance: 109.1662472161153
+___Test Local_ResNet_18 poisoned: True, epoch: 27: Average loss: nan, Accuracy: 0/9950 (0.0000%)
+___Train Local_ResNet_18,  epoch  27, local model 71, internal_epoch   1,  Average loss: 0.0319, Accuracy: 427/818 (52.2005%)
+___Train Local_ResNet_18,  epoch  27, local model 71, internal_epoch   2,  Average loss: 0.0046, Accuracy: 753/818 (92.0538%)
+___Test Local_ResNet_18 poisoned: False, epoch: 27: Average loss: 3.2677, Accuracy: 3482/10000 (34.8200%)
+___Train Local_ResNet_18,  epoch  27, local model 68, internal_epoch   1,  Average loss: 0.0220, Accuracy: 772/1163 (66.3801%)
+___Train Local_ResNet_18,  epoch  27, local model 68, internal_epoch   2,  Average loss: 0.0042, Accuracy: 1062/1163 (91.3156%)
+___Test Local_ResNet_18 poisoned: False, epoch: 27: Average loss: 2.9911, Accuracy: 3697/10000 (36.9700%)
+___Train Local_ResNet_18,  epoch  27, local model 82, internal_epoch   1,  Average loss: 0.0382, Accuracy: 216/500 (43.2000%)
+___Train Local_ResNet_18,  epoch  27, local model 82, internal_epoch   2,  Average loss: 0.0082, Accuracy: 437/500 (87.4000%)
+___Test Local_ResNet_18 poisoned: False, epoch: 27: Average loss: 2.5310, Accuracy: 4483/10000 (44.8300%)
+___Train Local_ResNet_18,  epoch  27, local model 96, internal_epoch   1,  Average loss: 0.0562, Accuracy: 90/311 (28.9389%)
+___Train Local_ResNet_18,  epoch  27, local model 96, internal_epoch   2,  Average loss: 0.0227, Accuracy: 203/311 (65.2733%)
+___Test Local_ResNet_18 poisoned: False, epoch: 27: Average loss: 2.0537, Accuracy: 5073/10000 (50.7300%)
+___Train Local_ResNet_18,  epoch  27, local model 53, internal_epoch   1,  Average loss: 0.0395, Accuracy: 388/813 (47.7245%)
+___Train Local_ResNet_18,  epoch  27, local model 53, internal_epoch   2,  Average loss: 0.0046, Accuracy: 742/813 (91.2669%)
+___Test Local_ResNet_18 poisoned: False, epoch: 27: Average loss: 7.4962, Accuracy: 568/10000 (5.6800%)
+___Train Local_ResNet_18,  epoch  27, local model 28, internal_epoch   1,  Average loss: 0.0165, Accuracy: 1176/1581 (74.3833%)
+___Train Local_ResNet_18,  epoch  27, local model 28, internal_epoch   2,  Average loss: 0.0029, Accuracy: 1496/1581 (94.6237%)
+___Test Local_ResNet_18 poisoned: False, epoch: 27: Average loss: 3.0491, Accuracy: 3669/10000 (36.6900%)
+poison local model 20 index 1 
+___Train Local_ResNet_18,  epoch  27, local model 20, internal_epoch   1,  Average loss: 0.0336, Accuracy: 447/807 (55.3903%)
+___Train Local_ResNet_18,  epoch  27, local model 20, internal_epoch   2,  Average loss: 0.0053, Accuracy: 725/807 (89.8389%)
+___Test Local_ResNet_18 poisoned: False, epoch: 27: Average loss: 3.9251, Accuracy: 2364/10000 (23.6400%)
+___Train Local_ResNet_18,  epoch  27, local model 37, internal_epoch   1,  Average loss: 0.0268, Accuracy: 730/1129 (64.6590%)
+___Train Local_ResNet_18,  epoch  27, local model 37, internal_epoch   2,  Average loss: 0.0024, Accuracy: 1084/1129 (96.0142%)
+___Test Local_ResNet_18 poisoned: False, epoch: 27: Average loss: 4.2123, Accuracy: 2371/10000 (23.7100%)
+___Train Local_ResNet_18,  epoch  27, local model 51, internal_epoch   1,  Average loss: 0.0255, Accuracy: 661/1049 (63.0124%)
+___Train Local_ResNet_18,  epoch  27, local model 51, internal_epoch   2,  Average loss: 0.0035, Accuracy: 978/1049 (93.2316%)
+___Test Local_ResNet_18 poisoned: False, epoch: 27: Average loss: 3.5098, Accuracy: 3041/10000 (30.4100%)
+time spent on training: 133.33532738685608
+[foolsgold agg] training data poison_ratio: 0.1555045871559633  data num: [549, 818, 1163, 500, 311, 813, 1581, 807, 1129, 1049]
+[foolsgold agg] considering poison per batch poison_fraction: 0.04859518348623853
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 27: Average loss: 1.7758, Accuracy: 5640/10000 (56.4000%)
+___Test Target_ResNet_18 poisoned: True, epoch: 27: Average loss: 10.9993, Accuracy: 13/9950 (0.1307%)
+Done in 196.55292773246765 sec.
+Server Epoch:28 choose agents : [94, 15, 75, 54, 87, 32, 39, 72, 63, 11].
+___Train Local_ResNet_18,  epoch  28, local model 94, internal_epoch   1,  Average loss: 0.0146, Accuracy: 1273/1662 (76.5945%)
+___Train Local_ResNet_18,  epoch  28, local model 94, internal_epoch   2,  Average loss: 0.0023, Accuracy: 1599/1662 (96.2094%)
+___Test Local_ResNet_18 poisoned: False, epoch: 28: Average loss: 2.7696, Accuracy: 3943/10000 (39.4300%)
+___Train Local_ResNet_18,  epoch  28, local model 15, internal_epoch   1,  Average loss: 0.0201, Accuracy: 806/1154 (69.8440%)
+___Train Local_ResNet_18,  epoch  28, local model 15, internal_epoch   2,  Average loss: 0.0049, Accuracy: 1092/1154 (94.6274%)
+___Test Local_ResNet_18 poisoned: False, epoch: 28: Average loss: 4.0622, Accuracy: 2743/10000 (27.4300%)
+___Train Local_ResNet_18,  epoch  28, local model 75, internal_epoch   1,  Average loss: 0.0301, Accuracy: 456/776 (58.7629%)
+___Train Local_ResNet_18,  epoch  28, local model 75, internal_epoch   2,  Average loss: 0.0075, Accuracy: 713/776 (91.8814%)
+___Test Local_ResNet_18 poisoned: False, epoch: 28: Average loss: 4.5010, Accuracy: 2275/10000 (22.7500%)
+___Train Local_ResNet_18,  epoch  28, local model 54, internal_epoch   1,  Average loss: 0.0225, Accuracy: 741/1130 (65.5752%)
+___Train Local_ResNet_18,  epoch  28, local model 54, internal_epoch   2,  Average loss: 0.0039, Accuracy: 1064/1130 (94.1593%)
+___Test Local_ResNet_18 poisoned: False, epoch: 28: Average loss: 3.7492, Accuracy: 2804/10000 (28.0400%)
+___Train Local_ResNet_18,  epoch  28, local model 87, internal_epoch   1,  Average loss: 0.0216, Accuracy: 760/1131 (67.1972%)
+___Train Local_ResNet_18,  epoch  28, local model 87, internal_epoch   2,  Average loss: 0.0030, Accuracy: 1071/1131 (94.6950%)
+___Test Local_ResNet_18 poisoned: False, epoch: 28: Average loss: 3.4369, Accuracy: 3044/10000 (30.4400%)
+___Train Local_ResNet_18,  epoch  28, local model 32, internal_epoch   1,  Average loss: 0.0353, Accuracy: 378/735 (51.4286%)
+___Train Local_ResNet_18,  epoch  28, local model 32, internal_epoch   2,  Average loss: 0.0015, Accuracy: 718/735 (97.6871%)
+___Test Local_ResNet_18 poisoned: False, epoch: 28: Average loss: 4.5394, Accuracy: 2176/10000 (21.7600%)
+___Train Local_ResNet_18,  epoch  28, local model 39, internal_epoch   1,  Average loss: 0.0283, Accuracy: 609/1013 (60.1185%)
+___Train Local_ResNet_18,  epoch  28, local model 39, internal_epoch   2,  Average loss: 0.0036, Accuracy: 949/1013 (93.6821%)
+___Test Local_ResNet_18 poisoned: False, epoch: 28: Average loss: 4.4078, Accuracy: 2217/10000 (22.1700%)
+___Train Local_ResNet_18,  epoch  28, local model 72, internal_epoch   1,  Average loss: 0.0256, Accuracy: 769/1241 (61.9662%)
+___Train Local_ResNet_18,  epoch  28, local model 72, internal_epoch   2,  Average loss: 0.0051, Accuracy: 1118/1241 (90.0886%)
+___Test Local_ResNet_18 poisoned: False, epoch: 28: Average loss: 3.1598, Accuracy: 3575/10000 (35.7500%)
+___Train Local_ResNet_18,  epoch  28, local model 63, internal_epoch   1,  Average loss: 0.0335, Accuracy: 483/888 (54.3919%)
+___Train Local_ResNet_18,  epoch  28, local model 63, internal_epoch   2,  Average loss: 0.0028, Accuracy: 850/888 (95.7207%)
+___Test Local_ResNet_18 poisoned: False, epoch: 28: Average loss: 5.1095, Accuracy: 1733/10000 (17.3300%)
+___Train Local_ResNet_18,  epoch  28, local model 11, internal_epoch   1,  Average loss: 0.0404, Accuracy: 368/712 (51.6854%)
+___Train Local_ResNet_18,  epoch  28, local model 11, internal_epoch   2,  Average loss: 0.0040, Accuracy: 665/712 (93.3989%)
+___Test Local_ResNet_18 poisoned: False, epoch: 28: Average loss: 5.4488, Accuracy: 1478/10000 (14.7800%)
+time spent on training: 55.00764083862305
+[foolsgold agg] training data poison_ratio: 0.0  data num: [1662, 1154, 776, 1130, 1131, 735, 1013, 1241, 888, 712]
+[foolsgold agg] considering poison per batch poison_fraction: 0.0
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 28: Average loss: 1.7760, Accuracy: 5636/10000 (56.3600%)
+___Test Target_ResNet_18 poisoned: True, epoch: 28: Average loss: 10.9943, Accuracy: 13/9950 (0.1307%)
+Done in 122.27960228919983 sec.
+Server Epoch:29 choose agents : [31, 47, 67, 32, 99, 41, 26, 37, 19, 88].
+___Train Local_ResNet_18,  epoch  29, local model 31, internal_epoch   1,  Average loss: 0.0535, Accuracy: 124/460 (26.9565%)
+___Train Local_ResNet_18,  epoch  29, local model 31, internal_epoch   2,  Average loss: 0.0068, Accuracy: 419/460 (91.0870%)
+___Test Local_ResNet_18 poisoned: False, epoch: 29: Average loss: 3.3522, Accuracy: 3218/10000 (32.1800%)
+___Train Local_ResNet_18,  epoch  29, local model 47, internal_epoch   1,  Average loss: 0.0944, Accuracy: 46/134 (34.3284%)
+___Train Local_ResNet_18,  epoch  29, local model 47, internal_epoch   2,  Average loss: 0.0550, Accuracy: 64/134 (47.7612%)
+___Test Local_ResNet_18 poisoned: False, epoch: 29: Average loss: 1.8904, Accuracy: 5460/10000 (54.6000%)
+___Train Local_ResNet_18,  epoch  29, local model 67, internal_epoch   1,  Average loss: 0.0490, Accuracy: 142/426 (33.3333%)
+___Train Local_ResNet_18,  epoch  29, local model 67, internal_epoch   2,  Average loss: 0.0099, Accuracy: 366/426 (85.9155%)
+___Test Local_ResNet_18 poisoned: False, epoch: 29: Average loss: 2.5106, Accuracy: 4279/10000 (42.7900%)
+___Train Local_ResNet_18,  epoch  29, local model 32, internal_epoch   1,  Average loss: 0.0361, Accuracy: 388/735 (52.7891%)
+___Train Local_ResNet_18,  epoch  29, local model 32, internal_epoch   2,  Average loss: 0.0014, Accuracy: 715/735 (97.2789%)
+___Test Local_ResNet_18 poisoned: False, epoch: 29: Average loss: 4.5503, Accuracy: 2193/10000 (21.9300%)
+___Train Local_ResNet_18,  epoch  29, local model 99, internal_epoch   1,  Average loss: 0.0319, Accuracy: 431/773 (55.7568%)
+___Train Local_ResNet_18,  epoch  29, local model 99, internal_epoch   2,  Average loss: 0.0054, Accuracy: 725/773 (93.7904%)
+___Test Local_ResNet_18 poisoned: False, epoch: 29: Average loss: 4.4440, Accuracy: 2154/10000 (21.5400%)
+___Train Local_ResNet_18,  epoch  29, local model 41, internal_epoch   1,  Average loss: 0.0409, Accuracy: 316/719 (43.9499%)
+___Train Local_ResNet_18,  epoch  29, local model 41, internal_epoch   2,  Average loss: 0.0105, Accuracy: 608/719 (84.5619%)
+___Test Local_ResNet_18 poisoned: False, epoch: 29: Average loss: 4.6639, Accuracy: 1992/10000 (19.9200%)
+___Train Local_ResNet_18,  epoch  29, local model 26, internal_epoch   1,  Average loss: 0.0184, Accuracy: 1042/1446 (72.0609%)
+___Train Local_ResNet_18,  epoch  29, local model 26, internal_epoch   2,  Average loss: 0.0031, Accuracy: 1359/1446 (93.9834%)
+___Test Local_ResNet_18 poisoned: False, epoch: 29: Average loss: 3.3159, Accuracy: 3335/10000 (33.3500%)
+___Train Local_ResNet_18,  epoch  29, local model 37, internal_epoch   1,  Average loss: 0.0246, Accuracy: 753/1129 (66.6962%)
+___Train Local_ResNet_18,  epoch  29, local model 37, internal_epoch   2,  Average loss: 0.0024, Accuracy: 1084/1129 (96.0142%)
+___Test Local_ResNet_18 poisoned: False, epoch: 29: Average loss: 4.2536, Accuracy: 2367/10000 (23.6700%)
+___Train Local_ResNet_18,  epoch  29, local model 19, internal_epoch   1,  Average loss: 0.0252, Accuracy: 667/1036 (64.3822%)
+___Train Local_ResNet_18,  epoch  29, local model 19, internal_epoch   2,  Average loss: 0.0037, Accuracy: 979/1036 (94.4981%)
+___Test Local_ResNet_18 poisoned: False, epoch: 29: Average loss: 5.4350, Accuracy: 1765/10000 (17.6500%)
+___Train Local_ResNet_18,  epoch  29, local model 88, internal_epoch   1,  Average loss: 0.0367, Accuracy: 288/603 (47.7612%)
+___Train Local_ResNet_18,  epoch  29, local model 88, internal_epoch   2,  Average loss: 0.0082, Accuracy: 535/603 (88.7231%)
+___Test Local_ResNet_18 poisoned: False, epoch: 29: Average loss: 3.7795, Accuracy: 2871/10000 (28.7100%)
+time spent on training: 55.243375062942505
+[foolsgold agg] training data poison_ratio: 0.0  data num: [460, 134, 426, 735, 773, 719, 1446, 1129, 1036, 603]
+[foolsgold agg] considering poison per batch poison_fraction: 0.0
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 29: Average loss: 1.7759, Accuracy: 5637/10000 (56.3700%)
+___Test Target_ResNet_18 poisoned: True, epoch: 29: Average loss: 10.9867, Accuracy: 13/9950 (0.1307%)
+Done in 119.46318459510803 sec.
+Server Epoch:30 choose agents : [54, 52, 43, 8, 89, 44, 5, 98, 17, 37].
+___Train Local_ResNet_18,  epoch  30, local model 54, internal_epoch   1,  Average loss: 0.0222, Accuracy: 743/1130 (65.7522%)
+___Train Local_ResNet_18,  epoch  30, local model 54, internal_epoch   2,  Average loss: 0.0041, Accuracy: 1049/1130 (92.8319%)
+___Test Local_ResNet_18 poisoned: False, epoch: 30: Average loss: 3.6745, Accuracy: 2913/10000 (29.1300%)
+___Train Local_ResNet_18,  epoch  30, local model 52, internal_epoch   1,  Average loss: 0.0406, Accuracy: 304/636 (47.7987%)
+___Train Local_ResNet_18,  epoch  30, local model 52, internal_epoch   2,  Average loss: 0.0041, Accuracy: 592/636 (93.0818%)
+___Test Local_ResNet_18 poisoned: False, epoch: 30: Average loss: 6.1216, Accuracy: 1151/10000 (11.5100%)
+___Train Local_ResNet_18,  epoch  30, local model 43, internal_epoch   1,  Average loss: 0.0325, Accuracy: 508/946 (53.6998%)
+___Train Local_ResNet_18,  epoch  30, local model 43, internal_epoch   2,  Average loss: 0.0053, Accuracy: 848/946 (89.6406%)
+___Test Local_ResNet_18 poisoned: False, epoch: 30: Average loss: 3.5419, Accuracy: 3116/10000 (31.1600%)
+___Train Local_ResNet_18,  epoch  30, local model 8, internal_epoch   1,  Average loss: 0.0175, Accuracy: 1089/1513 (71.9762%)
+___Train Local_ResNet_18,  epoch  30, local model 8, internal_epoch   2,  Average loss: 0.0046, Accuracy: 1390/1513 (91.8705%)
+___Test Local_ResNet_18 poisoned: False, epoch: 30: Average loss: 2.9650, Accuracy: 3786/10000 (37.8600%)
+___Train Local_ResNet_18,  epoch  30, local model 89, internal_epoch   1,  Average loss: 0.0306, Accuracy: 507/896 (56.5848%)
+___Train Local_ResNet_18,  epoch  30, local model 89, internal_epoch   2,  Average loss: 0.0056, Accuracy: 800/896 (89.2857%)
+___Test Local_ResNet_18 poisoned: False, epoch: 30: Average loss: 3.8956, Accuracy: 2616/10000 (26.1600%)
+___Train Local_ResNet_18,  epoch  30, local model 44, internal_epoch   1,  Average loss: 0.0154, Accuracy: 1304/1750 (74.5143%)
+___Train Local_ResNet_18,  epoch  30, local model 44, internal_epoch   2,  Average loss: 0.0031, Accuracy: 1662/1750 (94.9714%)
+___Test Local_ResNet_18 poisoned: False, epoch: 30: Average loss: 2.8573, Accuracy: 4017/10000 (40.1700%)
+___Train Local_ResNet_18,  epoch  30, local model 5, internal_epoch   1,  Average loss: 0.0131, Accuracy: 1304/1628 (80.0983%)
+___Train Local_ResNet_18,  epoch  30, local model 5, internal_epoch   2,  Average loss: 0.0011, Accuracy: 1593/1628 (97.8501%)
+___Test Local_ResNet_18 poisoned: False, epoch: 30: Average loss: 3.0552, Accuracy: 3747/10000 (37.4700%)
+___Train Local_ResNet_18,  epoch  30, local model 98, internal_epoch   1,  Average loss: 0.0584, Accuracy: 118/373 (31.6354%)
+___Train Local_ResNet_18,  epoch  30, local model 98, internal_epoch   2,  Average loss: 0.0165, Accuracy: 281/373 (75.3351%)
+___Test Local_ResNet_18 poisoned: False, epoch: 30: Average loss: 2.2248, Accuracy: 4771/10000 (47.7100%)
+___Train Local_ResNet_18,  epoch  30, local model 17, internal_epoch   1,  Average loss: 0.0177, Accuracy: 1137/1574 (72.2363%)
+___Train Local_ResNet_18,  epoch  30, local model 17, internal_epoch   2,  Average loss: 0.0029, Accuracy: 1486/1574 (94.4091%)
+___Test Local_ResNet_18 poisoned: False, epoch: 30: Average loss: 3.6813, Accuracy: 3140/10000 (31.4000%)
+___Train Local_ResNet_18,  epoch  30, local model 37, internal_epoch   1,  Average loss: 0.0254, Accuracy: 721/1129 (63.8618%)
+___Train Local_ResNet_18,  epoch  30, local model 37, internal_epoch   2,  Average loss: 0.0022, Accuracy: 1086/1129 (96.1913%)
+___Test Local_ResNet_18 poisoned: False, epoch: 30: Average loss: 4.2594, Accuracy: 2364/10000 (23.6400%)
+time spent on training: 62.62305665016174
+[foolsgold agg] training data poison_ratio: 0.0  data num: [1130, 636, 946, 1513, 896, 1750, 1628, 373, 1574, 1129]
+[foolsgold agg] considering poison per batch poison_fraction: 0.0
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 30: Average loss: 1.7758, Accuracy: 5639/10000 (56.3900%)
+___Test Target_ResNet_18 poisoned: True, epoch: 30: Average loss: 10.9883, Accuracy: 13/9950 (0.1307%)
+Done in 126.3248643875122 sec.
+Server Epoch:31 choose agents : [3, 74, 97, 44, 27, 75, 94, 78, 86, 38].
+___Train Local_ResNet_18,  epoch  31, local model 3, internal_epoch   1,  Average loss: 0.0320, Accuracy: 431/781 (55.1857%)
+___Train Local_ResNet_18,  epoch  31, local model 3, internal_epoch   2,  Average loss: 0.0037, Accuracy: 742/781 (95.0064%)
+___Test Local_ResNet_18 poisoned: False, epoch: 31: Average loss: 2.9672, Accuracy: 3800/10000 (38.0000%)
+poison local model 74 index 2 
+___Train Local_ResNet_18,  epoch  31, local model 74, internal_epoch   1,  Average loss: 0.0178, Accuracy: 1118/1552 (72.0361%)
+___Train Local_ResNet_18,  epoch  31, local model 74, internal_epoch   2,  Average loss: 0.0022, Accuracy: 1485/1552 (95.6830%)
+___Test Local_ResNet_18 poisoned: False, epoch: 31: Average loss: 4.3445, Accuracy: 2434/10000 (24.3400%)
+___Train Local_ResNet_18,  epoch  31, local model 97, internal_epoch   1,  Average loss: 0.0214, Accuracy: 827/1213 (68.1781%)
+___Train Local_ResNet_18,  epoch  31, local model 97, internal_epoch   2,  Average loss: 0.0030, Accuracy: 1141/1213 (94.0643%)
+___Test Local_ResNet_18 poisoned: False, epoch: 31: Average loss: 3.7139, Accuracy: 2901/10000 (29.0100%)
+___Train Local_ResNet_18,  epoch  31, local model 44, internal_epoch   1,  Average loss: 0.0157, Accuracy: 1305/1750 (74.5714%)
+___Train Local_ResNet_18,  epoch  31, local model 44, internal_epoch   2,  Average loss: 0.0029, Accuracy: 1668/1750 (95.3143%)
+___Test Local_ResNet_18 poisoned: False, epoch: 31: Average loss: 2.9103, Accuracy: 3927/10000 (39.2700%)
+___Train Local_ResNet_18,  epoch  31, local model 27, internal_epoch   1,  Average loss: 0.0180, Accuracy: 1164/1587 (73.3459%)
+___Train Local_ResNet_18,  epoch  31, local model 27, internal_epoch   2,  Average loss: 0.0035, Accuracy: 1483/1587 (93.4468%)
+___Test Local_ResNet_18 poisoned: False, epoch: 31: Average loss: 3.1631, Accuracy: 3489/10000 (34.8900%)
+___Train Local_ResNet_18,  epoch  31, local model 75, internal_epoch   1,  Average loss: 0.0330, Accuracy: 441/776 (56.8299%)
+___Train Local_ResNet_18,  epoch  31, local model 75, internal_epoch   2,  Average loss: 0.0036, Accuracy: 728/776 (93.8144%)
+___Test Local_ResNet_18 poisoned: False, epoch: 31: Average loss: 4.0102, Accuracy: 2573/10000 (25.7300%)
+___Train Local_ResNet_18,  epoch  31, local model 94, internal_epoch   1,  Average loss: 0.0142, Accuracy: 1295/1662 (77.9182%)
+___Train Local_ResNet_18,  epoch  31, local model 94, internal_epoch   2,  Average loss: 0.0023, Accuracy: 1595/1662 (95.9687%)
+___Test Local_ResNet_18 poisoned: False, epoch: 31: Average loss: 2.8914, Accuracy: 3752/10000 (37.5200%)
+___Train Local_ResNet_18,  epoch  31, local model 78, internal_epoch   1,  Average loss: 0.0503, Accuracy: 142/416 (34.1346%)
+___Train Local_ResNet_18,  epoch  31, local model 78, internal_epoch   2,  Average loss: 0.0108, Accuracy: 352/416 (84.6154%)
+___Test Local_ResNet_18 poisoned: False, epoch: 31: Average loss: 2.4312, Accuracy: 4487/10000 (44.8700%)
+___Train Local_ResNet_18,  epoch  31, local model 86, internal_epoch   1,  Average loss: 0.0322, Accuracy: 545/1003 (54.3370%)
+___Train Local_ResNet_18,  epoch  31, local model 86, internal_epoch   2,  Average loss: 0.0055, Accuracy: 910/1003 (90.7278%)
+___Test Local_ResNet_18 poisoned: False, epoch: 31: Average loss: 3.1563, Accuracy: 3488/10000 (34.8800%)
+___Train Local_ResNet_18,  epoch  31, local model 38, internal_epoch   1,  Average loss: 0.0194, Accuracy: 804/1131 (71.0875%)
+___Train Local_ResNet_18,  epoch  31, local model 38, internal_epoch   2,  Average loss: 0.0026, Accuracy: 1080/1131 (95.4907%)
+___Test Local_ResNet_18 poisoned: False, epoch: 31: Average loss: 3.5010, Accuracy: 3171/10000 (31.7100%)
+time spent on training: 74.72942543029785
+[foolsgold agg] training data poison_ratio: 0.13073877516637183  data num: [781, 1552, 1213, 1750, 1587, 776, 1662, 416, 1003, 1131]
+[foolsgold agg] considering poison per batch poison_fraction: 0.040855867239491195
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 31: Average loss: 1.7758, Accuracy: 5637/10000 (56.3700%)
+___Test Target_ResNet_18 poisoned: True, epoch: 31: Average loss: 10.9890, Accuracy: 13/9950 (0.1307%)
+Done in 139.6478488445282 sec.
+Server Epoch:32 choose agents : [50, 5, 60, 7, 47, 95, 49, 2, 29, 21].
+___Train Local_ResNet_18,  epoch  32, local model 50, internal_epoch   1,  Average loss: 0.0309, Accuracy: 450/809 (55.6242%)
+___Train Local_ResNet_18,  epoch  32, local model 50, internal_epoch   2,  Average loss: 0.0029, Accuracy: 772/809 (95.4265%)
+___Test Local_ResNet_18 poisoned: False, epoch: 32: Average loss: 3.5844, Accuracy: 2948/10000 (29.4800%)
+___Train Local_ResNet_18,  epoch  32, local model 5, internal_epoch   1,  Average loss: 0.0125, Accuracy: 1317/1628 (80.8968%)
+___Train Local_ResNet_18,  epoch  32, local model 5, internal_epoch   2,  Average loss: 0.0011, Accuracy: 1602/1628 (98.4029%)
+___Test Local_ResNet_18 poisoned: False, epoch: 32: Average loss: 2.9785, Accuracy: 3887/10000 (38.8700%)
+___Train Local_ResNet_18,  epoch  32, local model 60, internal_epoch   1,  Average loss: 0.0154, Accuracy: 1713/2227 (76.9196%)
+___Train Local_ResNet_18,  epoch  32, local model 60, internal_epoch   2,  Average loss: 0.0025, Accuracy: 2122/2227 (95.2851%)
+___Test Local_ResNet_18 poisoned: False, epoch: 32: Average loss: 3.2588, Accuracy: 3372/10000 (33.7200%)
+___Train Local_ResNet_18,  epoch  32, local model 7, internal_epoch   1,  Average loss: 0.0316, Accuracy: 499/891 (56.0045%)
+___Train Local_ResNet_18,  epoch  32, local model 7, internal_epoch   2,  Average loss: 0.0044, Accuracy: 825/891 (92.5926%)
+___Test Local_ResNet_18 poisoned: False, epoch: 32: Average loss: 4.8852, Accuracy: 2147/10000 (21.4700%)
+___Train Local_ResNet_18,  epoch  32, local model 47, internal_epoch   1,  Average loss: 0.0679, Accuracy: 43/134 (32.0896%)
+___Train Local_ResNet_18,  epoch  32, local model 47, internal_epoch   2,  Average loss: 0.0499, Accuracy: 63/134 (47.0149%)
+___Test Local_ResNet_18 poisoned: False, epoch: 32: Average loss: 1.8923, Accuracy: 5456/10000 (54.5600%)
+poison local model 95 index 3 
+___Train Local_ResNet_18,  epoch  32, local model 95, internal_epoch   1,  Average loss: 0.0558, Accuracy: 237/599 (39.5659%)
+___Train Local_ResNet_18,  epoch  32, local model 95, internal_epoch   2,  Average loss: 0.0114, Accuracy: 527/599 (87.9800%)
+___Test Local_ResNet_18 poisoned: False, epoch: 32: Average loss: 8.4279, Accuracy: 388/10000 (3.8800%)
+___Train Local_ResNet_18,  epoch  32, local model 49, internal_epoch   1,  Average loss: 0.0436, Accuracy: 168/440 (38.1818%)
+___Train Local_ResNet_18,  epoch  32, local model 49, internal_epoch   2,  Average loss: 0.0110, Accuracy: 368/440 (83.6364%)
+___Test Local_ResNet_18 poisoned: False, epoch: 32: Average loss: 2.3659, Accuracy: 4642/10000 (46.4200%)
+___Train Local_ResNet_18,  epoch  32, local model 2, internal_epoch   1,  Average loss: 0.0444, Accuracy: 256/605 (42.3140%)
+___Train Local_ResNet_18,  epoch  32, local model 2, internal_epoch   2,  Average loss: 0.0047, Accuracy: 562/605 (92.8926%)
+___Test Local_ResNet_18 poisoned: False, epoch: 32: Average loss: 4.2671, Accuracy: 2434/10000 (24.3400%)
+___Train Local_ResNet_18,  epoch  32, local model 29, internal_epoch   1,  Average loss: 0.0167, Accuracy: 1076/1440 (74.7222%)
+___Train Local_ResNet_18,  epoch  32, local model 29, internal_epoch   2,  Average loss: 0.0024, Accuracy: 1375/1440 (95.4861%)
+___Test Local_ResNet_18 poisoned: False, epoch: 32: Average loss: 3.6741, Accuracy: 3028/10000 (30.2800%)
+___Train Local_ResNet_18,  epoch  32, local model 21, internal_epoch   1,  Average loss: 0.0148, Accuracy: 1505/1949 (77.2191%)
+___Train Local_ResNet_18,  epoch  32, local model 21, internal_epoch   2,  Average loss: 0.0035, Accuracy: 1825/1949 (93.6378%)
+___Test Local_ResNet_18 poisoned: False, epoch: 32: Average loss: 3.1178, Accuracy: 3505/10000 (35.0500%)
+time spent on training: 70.89794659614563
+[foolsgold agg] training data poison_ratio: 0.055866442827830626  data num: [809, 1628, 2227, 891, 134, 599, 440, 605, 1440, 1949]
+[foolsgold agg] considering poison per batch poison_fraction: 0.01745826338369707
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 32: Average loss: 1.7758, Accuracy: 5637/10000 (56.3700%)
+___Test Target_ResNet_18 poisoned: True, epoch: 32: Average loss: 10.9842, Accuracy: 13/9950 (0.1307%)
+Done in 135.18829202651978 sec.
+Server Epoch:33 choose agents : [66, 30, 96, 38, 79, 7, 43, 86, 47, 81].
+___Train Local_ResNet_18,  epoch  33, local model 66, internal_epoch   1,  Average loss: 0.0164, Accuracy: 1025/1402 (73.1098%)
+___Train Local_ResNet_18,  epoch  33, local model 66, internal_epoch   2,  Average loss: 0.0040, Accuracy: 1305/1402 (93.0813%)
+___Test Local_ResNet_18 poisoned: False, epoch: 33: Average loss: 2.7153, Accuracy: 4020/10000 (40.2000%)
+___Train Local_ResNet_18,  epoch  33, local model 30, internal_epoch   1,  Average loss: 0.0448, Accuracy: 210/486 (43.2099%)
+___Train Local_ResNet_18,  epoch  33, local model 30, internal_epoch   2,  Average loss: 0.0051, Accuracy: 454/486 (93.4156%)
+___Test Local_ResNet_18 poisoned: False, epoch: 33: Average loss: 3.0149, Accuracy: 3803/10000 (38.0300%)
+___Train Local_ResNet_18,  epoch  33, local model 96, internal_epoch   1,  Average loss: 0.0557, Accuracy: 89/311 (28.6174%)
+___Train Local_ResNet_18,  epoch  33, local model 96, internal_epoch   2,  Average loss: 0.0234, Accuracy: 203/311 (65.2733%)
+___Test Local_ResNet_18 poisoned: False, epoch: 33: Average loss: 2.0643, Accuracy: 5068/10000 (50.6800%)
+___Train Local_ResNet_18,  epoch  33, local model 38, internal_epoch   1,  Average loss: 0.0193, Accuracy: 800/1131 (70.7339%)
+___Train Local_ResNet_18,  epoch  33, local model 38, internal_epoch   2,  Average loss: 0.0024, Accuracy: 1091/1131 (96.4633%)
+___Test Local_ResNet_18 poisoned: False, epoch: 33: Average loss: 3.3835, Accuracy: 3294/10000 (32.9400%)
+___Train Local_ResNet_18,  epoch  33, local model 79, internal_epoch   1,  Average loss: 0.0537, Accuracy: 64/197 (32.4873%)
+___Train Local_ResNet_18,  epoch  33, local model 79, internal_epoch   2,  Average loss: 0.0408, Accuracy: 119/197 (60.4061%)
+___Test Local_ResNet_18 poisoned: False, epoch: 33: Average loss: 1.9366, Accuracy: 5352/10000 (53.5200%)
+___Train Local_ResNet_18,  epoch  33, local model 7, internal_epoch   1,  Average loss: 0.0319, Accuracy: 522/891 (58.5859%)
+___Train Local_ResNet_18,  epoch  33, local model 7, internal_epoch   2,  Average loss: 0.0040, Accuracy: 834/891 (93.6027%)
+___Test Local_ResNet_18 poisoned: False, epoch: 33: Average loss: 4.6674, Accuracy: 2246/10000 (22.4600%)
+___Train Local_ResNet_18,  epoch  33, local model 43, internal_epoch   1,  Average loss: 0.0344, Accuracy: 500/946 (52.8541%)
+___Train Local_ResNet_18,  epoch  33, local model 43, internal_epoch   2,  Average loss: 0.0047, Accuracy: 851/946 (89.9577%)
+___Test Local_ResNet_18 poisoned: False, epoch: 33: Average loss: 3.4900, Accuracy: 3197/10000 (31.9700%)
+___Train Local_ResNet_18,  epoch  33, local model 86, internal_epoch   1,  Average loss: 0.0315, Accuracy: 569/1003 (56.7298%)
+___Train Local_ResNet_18,  epoch  33, local model 86, internal_epoch   2,  Average loss: 0.0051, Accuracy: 907/1003 (90.4287%)
+___Test Local_ResNet_18 poisoned: False, epoch: 33: Average loss: 3.2142, Accuracy: 3393/10000 (33.9300%)
+___Train Local_ResNet_18,  epoch  33, local model 47, internal_epoch   1,  Average loss: 0.0754, Accuracy: 46/134 (34.3284%)
+___Train Local_ResNet_18,  epoch  33, local model 47, internal_epoch   2,  Average loss: 0.0487, Accuracy: 69/134 (51.4925%)
+___Test Local_ResNet_18 poisoned: False, epoch: 33: Average loss: 1.9362, Accuracy: 5374/10000 (53.7400%)
+___Train Local_ResNet_18,  epoch  33, local model 81, internal_epoch   1,  Average loss: 0.0353, Accuracy: 393/774 (50.7752%)
+___Train Local_ResNet_18,  epoch  33, local model 81, internal_epoch   2,  Average loss: 0.0079, Accuracy: 673/774 (86.9509%)
+___Test Local_ResNet_18 poisoned: False, epoch: 33: Average loss: 4.1882, Accuracy: 2442/10000 (24.4200%)
+time spent on training: 58.7100191116333
+[foolsgold agg] training data poison_ratio: 0.0  data num: [1402, 486, 311, 1131, 197, 891, 946, 1003, 134, 774]
+[foolsgold agg] considering poison per batch poison_fraction: 0.0
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 33: Average loss: 1.7758, Accuracy: 5633/10000 (56.3300%)
+___Test Target_ResNet_18 poisoned: True, epoch: 33: Average loss: 10.9846, Accuracy: 13/9950 (0.1307%)
+Done in 121.84152340888977 sec.
+Server Epoch:34 choose agents : [37, 19, 18, 89, 64, 81, 8, 56, 34, 85].
+___Train Local_ResNet_18,  epoch  34, local model 37, internal_epoch   1,  Average loss: 0.0258, Accuracy: 716/1129 (63.4190%)
+___Train Local_ResNet_18,  epoch  34, local model 37, internal_epoch   2,  Average loss: 0.0023, Accuracy: 1090/1129 (96.5456%)
+___Test Local_ResNet_18 poisoned: False, epoch: 34: Average loss: 4.2794, Accuracy: 2350/10000 (23.5000%)
+___Train Local_ResNet_18,  epoch  34, local model 19, internal_epoch   1,  Average loss: 0.0271, Accuracy: 672/1036 (64.8649%)
+___Train Local_ResNet_18,  epoch  34, local model 19, internal_epoch   2,  Average loss: 0.0024, Accuracy: 993/1036 (95.8494%)
+___Test Local_ResNet_18 poisoned: False, epoch: 34: Average loss: 5.4274, Accuracy: 1794/10000 (17.9400%)
+___Train Local_ResNet_18,  epoch  34, local model 18, internal_epoch   1,  Average loss: 0.0415, Accuracy: 219/530 (41.3208%)
+___Train Local_ResNet_18,  epoch  34, local model 18, internal_epoch   2,  Average loss: 0.0049, Accuracy: 496/530 (93.5849%)
+___Test Local_ResNet_18 poisoned: False, epoch: 34: Average loss: 3.8630, Accuracy: 2758/10000 (27.5800%)
+___Train Local_ResNet_18,  epoch  34, local model 89, internal_epoch   1,  Average loss: 0.0317, Accuracy: 517/896 (57.7009%)
+___Train Local_ResNet_18,  epoch  34, local model 89, internal_epoch   2,  Average loss: 0.0050, Accuracy: 804/896 (89.7321%)
+___Test Local_ResNet_18 poisoned: False, epoch: 34: Average loss: 3.9028, Accuracy: 2590/10000 (25.9000%)
+___Train Local_ResNet_18,  epoch  34, local model 64, internal_epoch   1,  Average loss: 0.0232, Accuracy: 602/953 (63.1689%)
+___Train Local_ResNet_18,  epoch  34, local model 64, internal_epoch   2,  Average loss: 0.0050, Accuracy: 864/953 (90.6611%)
+___Test Local_ResNet_18 poisoned: False, epoch: 34: Average loss: 3.3039, Accuracy: 3342/10000 (33.4200%)
+___Train Local_ResNet_18,  epoch  34, local model 81, internal_epoch   1,  Average loss: 0.0340, Accuracy: 383/774 (49.4832%)
+___Train Local_ResNet_18,  epoch  34, local model 81, internal_epoch   2,  Average loss: 0.0060, Accuracy: 692/774 (89.4057%)
+___Test Local_ResNet_18 poisoned: False, epoch: 34: Average loss: 3.9897, Accuracy: 2546/10000 (25.4600%)
+___Train Local_ResNet_18,  epoch  34, local model 8, internal_epoch   1,  Average loss: 0.0185, Accuracy: 1057/1513 (69.8612%)
+___Train Local_ResNet_18,  epoch  34, local model 8, internal_epoch   2,  Average loss: 0.0040, Accuracy: 1406/1513 (92.9280%)
+___Test Local_ResNet_18 poisoned: False, epoch: 34: Average loss: 2.9864, Accuracy: 3708/10000 (37.0800%)
+___Train Local_ResNet_18,  epoch  34, local model 56, internal_epoch   1,  Average loss: 0.0587, Accuracy: 35/186 (18.8172%)
+___Train Local_ResNet_18,  epoch  34, local model 56, internal_epoch   2,  Average loss: 0.0368, Accuracy: 82/186 (44.0860%)
+___Test Local_ResNet_18 poisoned: False, epoch: 34: Average loss: 1.8686, Accuracy: 5456/10000 (54.5600%)
+___Train Local_ResNet_18,  epoch  34, local model 34, internal_epoch   1,  Average loss: 0.0226, Accuracy: 970/1427 (67.9748%)
+___Train Local_ResNet_18,  epoch  34, local model 34, internal_epoch   2,  Average loss: 0.0044, Accuracy: 1314/1427 (92.0813%)
+___Test Local_ResNet_18 poisoned: False, epoch: 34: Average loss: 3.0208, Accuracy: 3683/10000 (36.8300%)
+___Train Local_ResNet_18,  epoch  34, local model 85, internal_epoch   1,  Average loss: 0.0128, Accuracy: 1605/1988 (80.7344%)
+___Train Local_ResNet_18,  epoch  34, local model 85, internal_epoch   2,  Average loss: 0.0036, Accuracy: 1887/1988 (94.9195%)
+___Test Local_ResNet_18 poisoned: False, epoch: 34: Average loss: 2.8575, Accuracy: 3939/10000 (39.3900%)
+time spent on training: 64.2545371055603
+[foolsgold agg] training data poison_ratio: 0.0  data num: [1129, 1036, 530, 896, 953, 774, 1513, 186, 1427, 1988]
+[foolsgold agg] considering poison per batch poison_fraction: 0.0
+[foolsgold agg] wv: [1.         1.         1.         1.         0.57813399 1.
+ 1.         0.57813399 1.         1.        ]
+___Test Target_ResNet_18 poisoned: False, epoch: 34: Average loss: 1.7757, Accuracy: 5638/10000 (56.3800%)
+___Test Target_ResNet_18 poisoned: True, epoch: 34: Average loss: 10.9840, Accuracy: 13/9950 (0.1307%)
+Done in 128.59542083740234 sec.
+Server Epoch:35 choose agents : [36, 66, 72, 6, 20, 42, 12, 54, 96, 2].
+___Train Local_ResNet_18,  epoch  35, local model 36, internal_epoch   1,  Average loss: 0.0403, Accuracy: 167/408 (40.9314%)
+___Train Local_ResNet_18,  epoch  35, local model 36, internal_epoch   2,  Average loss: 0.0091, Accuracy: 349/408 (85.5392%)
+___Test Local_ResNet_18 poisoned: False, epoch: 35: Average loss: 2.6061, Accuracy: 4190/10000 (41.9000%)
+___Train Local_ResNet_18,  epoch  35, local model 66, internal_epoch   1,  Average loss: 0.0163, Accuracy: 1037/1402 (73.9658%)
+___Train Local_ResNet_18,  epoch  35, local model 66, internal_epoch   2,  Average loss: 0.0037, Accuracy: 1297/1402 (92.5107%)
+___Test Local_ResNet_18 poisoned: False, epoch: 35: Average loss: 2.7661, Accuracy: 3980/10000 (39.8000%)
+___Train Local_ResNet_18,  epoch  35, local model 72, internal_epoch   1,  Average loss: 0.0248, Accuracy: 804/1241 (64.7865%)
+___Train Local_ResNet_18,  epoch  35, local model 72, internal_epoch   2,  Average loss: 0.0051, Accuracy: 1119/1241 (90.1692%)
+___Test Local_ResNet_18 poisoned: False, epoch: 35: Average loss: 3.1476, Accuracy: 3598/10000 (35.9800%)
+___Train Local_ResNet_18,  epoch  35, local model 6, internal_epoch   1,  Average loss: 0.0155, Accuracy: 1495/1956 (76.4315%)
+___Train Local_ResNet_18,  epoch  35, local model 6, internal_epoch   2,  Average loss: 0.0027, Accuracy: 1854/1956 (94.7853%)
+___Test Local_ResNet_18 poisoned: False, epoch: 35: Average loss: 3.2257, Accuracy: 3391/10000 (33.9100%)
+poison local model 20 index 1 
+___Train Local_ResNet_18,  epoch  35, local model 20, internal_epoch   1,  Average loss: 0.0348, Accuracy: 447/807 (55.3903%)
+___Train Local_ResNet_18,  epoch  35, local model 20, internal_epoch   2,  Average loss: 0.0050, Accuracy: 737/807 (91.3259%)
+___Test Local_ResNet_18 poisoned: False, epoch: 35: Average loss: 3.9118, Accuracy: 2328/10000 (23.2800%)
+___Train Local_ResNet_18,  epoch  35, local model 42, internal_epoch   1,  Average loss: 0.0161, Accuracy: 1031/1372 (75.1458%)
+___Train Local_ResNet_18,  epoch  35, local model 42, internal_epoch   2,  Average loss: 0.0023, Accuracy: 1309/1372 (95.4082%)
+___Test Local_ResNet_18 poisoned: False, epoch: 35: Average loss: 3.1134, Accuracy: 3543/10000 (35.4300%)
+___Train Local_ResNet_18,  epoch  35, local model 12, internal_epoch   1,  Average loss: 0.0510, Accuracy: 92/338 (27.2189%)
+___Train Local_ResNet_18,  epoch  35, local model 12, internal_epoch   2,  Average loss: 0.0107, Accuracy: 280/338 (82.8402%)
+___Test Local_ResNet_18 poisoned: False, epoch: 35: Average loss: 2.4172, Accuracy: 4529/10000 (45.2900%)
+___Train Local_ResNet_18,  epoch  35, local model 54, internal_epoch   1,  Average loss: 0.0237, Accuracy: 723/1130 (63.9823%)
+___Train Local_ResNet_18,  epoch  35, local model 54, internal_epoch   2,  Average loss: 0.0035, Accuracy: 1058/1130 (93.6283%)
+___Test Local_ResNet_18 poisoned: False, epoch: 35: Average loss: 3.7282, Accuracy: 2883/10000 (28.8300%)
+___Train Local_ResNet_18,  epoch  35, local model 96, internal_epoch   1,  Average loss: 0.0552, Accuracy: 95/311 (30.5466%)
+___Train Local_ResNet_18,  epoch  35, local model 96, internal_epoch   2,  Average loss: 0.0226, Accuracy: 205/311 (65.9164%)
+___Test Local_ResNet_18 poisoned: False, epoch: 35: Average loss: 2.0789, Accuracy: 5051/10000 (50.5100%)
+___Train Local_ResNet_18,  epoch  35, local model 2, internal_epoch   1,  Average loss: 0.0434, Accuracy: 262/605 (43.3058%)
+___Train Local_ResNet_18,  epoch  35, local model 2, internal_epoch   2,  Average loss: 0.0045, Accuracy: 561/605 (92.7273%)
+___Test Local_ResNet_18 poisoned: False, epoch: 35: Average loss: 4.2472, Accuracy: 2454/10000 (24.5400%)
+time spent on training: 72.00499844551086
+[foolsgold agg] training data poison_ratio: 0.08432601880877742  data num: [408, 1402, 1241, 1956, 807, 1372, 338, 1130, 311, 605]
+[foolsgold agg] considering poison per batch poison_fraction: 0.026351880877742945
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 35: Average loss: 1.7757, Accuracy: 5637/10000 (56.3700%)
+___Test Target_ResNet_18 poisoned: True, epoch: 35: Average loss: 10.9844, Accuracy: 13/9950 (0.1307%)
+Done in 134.82173323631287 sec.
+Server Epoch:36 choose agents : [86, 83, 10, 13, 74, 76, 92, 87, 16, 70].
+___Train Local_ResNet_18,  epoch  36, local model 86, internal_epoch   1,  Average loss: 0.0321, Accuracy: 567/1003 (56.5304%)
+___Train Local_ResNet_18,  epoch  36, local model 86, internal_epoch   2,  Average loss: 0.0051, Accuracy: 915/1003 (91.2263%)
+___Test Local_ResNet_18 poisoned: False, epoch: 36: Average loss: 3.0910, Accuracy: 3613/10000 (36.1300%)
+___Train Local_ResNet_18,  epoch  36, local model 83, internal_epoch   1,  Average loss: 0.0126, Accuracy: 1564/1953 (80.0819%)
+___Train Local_ResNet_18,  epoch  36, local model 83, internal_epoch   2,  Average loss: 0.0025, Accuracy: 1869/1953 (95.6989%)
+___Test Local_ResNet_18 poisoned: False, epoch: 36: Average loss: 2.8067, Accuracy: 3862/10000 (38.6200%)
+___Train Local_ResNet_18,  epoch  36, local model 10, internal_epoch   1,  Average loss: 0.0299, Accuracy: 497/861 (57.7236%)
+___Train Local_ResNet_18,  epoch  36, local model 10, internal_epoch   2,  Average loss: 0.0019, Accuracy: 842/861 (97.7933%)
+___Test Local_ResNet_18 poisoned: False, epoch: 36: Average loss: 4.2970, Accuracy: 2581/10000 (25.8100%)
+___Train Local_ResNet_18,  epoch  36, local model 13, internal_epoch   1,  Average loss: 0.0156, Accuracy: 1278/1645 (77.6900%)
+___Train Local_ResNet_18,  epoch  36, local model 13, internal_epoch   2,  Average loss: 0.0025, Accuracy: 1581/1645 (96.1094%)
+___Test Local_ResNet_18 poisoned: False, epoch: 36: Average loss: 2.6929, Accuracy: 4106/10000 (41.0600%)
+poison local model 74 index 2 
+___Train Local_ResNet_18,  epoch  36, local model 74, internal_epoch   1,  Average loss: 0.0173, Accuracy: 1114/1552 (71.7784%)
+___Train Local_ResNet_18,  epoch  36, local model 74, internal_epoch   2,  Average loss: 0.0020, Accuracy: 1484/1552 (95.6186%)
+___Test Local_ResNet_18 poisoned: False, epoch: 36: Average loss: 4.4407, Accuracy: 2397/10000 (23.9700%)
+___Train Local_ResNet_18,  epoch  36, local model 76, internal_epoch   1,  Average loss: 0.0497, Accuracy: 155/466 (33.2618%)
+___Train Local_ResNet_18,  epoch  36, local model 76, internal_epoch   2,  Average loss: 0.0090, Accuracy: 404/466 (86.6953%)
+___Test Local_ResNet_18 poisoned: False, epoch: 36: Average loss: 2.5661, Accuracy: 4229/10000 (42.2900%)
+___Train Local_ResNet_18,  epoch  36, local model 92, internal_epoch   1,  Average loss: 0.0191, Accuracy: 1240/1715 (72.3032%)
+___Train Local_ResNet_18,  epoch  36, local model 92, internal_epoch   2,  Average loss: 0.0027, Accuracy: 1618/1715 (94.3440%)
+___Test Local_ResNet_18 poisoned: False, epoch: 36: Average loss: 3.4926, Accuracy: 3121/10000 (31.2100%)
+___Train Local_ResNet_18,  epoch  36, local model 87, internal_epoch   1,  Average loss: 0.0212, Accuracy: 760/1131 (67.1972%)
+___Train Local_ResNet_18,  epoch  36, local model 87, internal_epoch   2,  Average loss: 0.0029, Accuracy: 1066/1131 (94.2529%)
+___Test Local_ResNet_18 poisoned: False, epoch: 36: Average loss: 3.5748, Accuracy: 2886/10000 (28.8600%)
+___Train Local_ResNet_18,  epoch  36, local model 16, internal_epoch   1,  Average loss: 0.0388, Accuracy: 388/708 (54.8023%)
+___Train Local_ResNet_18,  epoch  36, local model 16, internal_epoch   2,  Average loss: 0.0036, Accuracy: 663/708 (93.6441%)
+___Test Local_ResNet_18 poisoned: False, epoch: 36: Average loss: 4.7387, Accuracy: 2164/10000 (21.6400%)
+___Train Local_ResNet_18,  epoch  36, local model 70, internal_epoch   1,  Average loss: 0.0165, Accuracy: 1069/1418 (75.3879%)
+___Train Local_ResNet_18,  epoch  36, local model 70, internal_epoch   2,  Average loss: 0.0034, Accuracy: 1331/1418 (93.8646%)
+___Test Local_ResNet_18 poisoned: False, epoch: 36: Average loss: 3.1671, Accuracy: 3395/10000 (33.9500%)
+time spent on training: 75.09063076972961
+[foolsgold agg] training data poison_ratio: 0.12463861227112111  data num: [1003, 1953, 861, 1645, 1552, 466, 1715, 1131, 708, 1418]
+[foolsgold agg] considering poison per batch poison_fraction: 0.03894956633472535
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 36: Average loss: 1.7756, Accuracy: 5638/10000 (56.3800%)
+___Test Target_ResNet_18 poisoned: True, epoch: 36: Average loss: 10.9839, Accuracy: 13/9950 (0.1307%)
+Done in 141.38482475280762 sec.
+Server Epoch:37 choose agents : [80, 0, 13, 16, 71, 60, 59, 8, 46, 98].
+___Train Local_ResNet_18,  epoch  37, local model 80, internal_epoch   1,  Average loss: 0.0432, Accuracy: 289/682 (42.3754%)
+___Train Local_ResNet_18,  epoch  37, local model 80, internal_epoch   2,  Average loss: 0.0054, Accuracy: 630/682 (92.3754%)
+___Test Local_ResNet_18 poisoned: False, epoch: 37: Average loss: 3.4991, Accuracy: 3236/10000 (32.3600%)
+poison local model 0 index 0 
+___Train Local_ResNet_18,  epoch  37, local model 0, internal_epoch   1,  Average loss: 0.0243, Accuracy: 1029/1657 (62.1002%)
+___Train Local_ResNet_18,  epoch  37, local model 0, internal_epoch   2,  Average loss: 0.0057, Accuracy: 1471/1657 (88.7749%)
+___Test Local_ResNet_18 poisoned: False, epoch: 37: Average loss: 3.2112, Accuracy: 3504/10000 (35.0400%)
+___Train Local_ResNet_18,  epoch  37, local model 13, internal_epoch   1,  Average loss: 0.0149, Accuracy: 1282/1645 (77.9331%)
+___Train Local_ResNet_18,  epoch  37, local model 13, internal_epoch   2,  Average loss: 0.0028, Accuracy: 1575/1645 (95.7447%)
+___Test Local_ResNet_18 poisoned: False, epoch: 37: Average loss: 2.6801, Accuracy: 4050/10000 (40.5000%)
+___Train Local_ResNet_18,  epoch  37, local model 16, internal_epoch   1,  Average loss: 0.0338, Accuracy: 400/708 (56.4972%)
+___Train Local_ResNet_18,  epoch  37, local model 16, internal_epoch   2,  Average loss: 0.0048, Accuracy: 656/708 (92.6554%)
+___Test Local_ResNet_18 poisoned: False, epoch: 37: Average loss: 5.1855, Accuracy: 1899/10000 (18.9900%)
+___Train Local_ResNet_18,  epoch  37, local model 71, internal_epoch   1,  Average loss: 0.0322, Accuracy: 426/818 (52.0782%)
+___Train Local_ResNet_18,  epoch  37, local model 71, internal_epoch   2,  Average loss: 0.0047, Accuracy: 744/818 (90.9535%)
+___Test Local_ResNet_18 poisoned: False, epoch: 37: Average loss: 3.2414, Accuracy: 3474/10000 (34.7400%)
+___Train Local_ResNet_18,  epoch  37, local model 60, internal_epoch   1,  Average loss: 0.0154, Accuracy: 1718/2227 (77.1441%)
+___Train Local_ResNet_18,  epoch  37, local model 60, internal_epoch   2,  Average loss: 0.0022, Accuracy: 2139/2227 (96.0485%)
+___Test Local_ResNet_18 poisoned: False, epoch: 37: Average loss: 3.2693, Accuracy: 3367/10000 (33.6700%)
+___Train Local_ResNet_18,  epoch  37, local model 59, internal_epoch   1,  Average loss: 0.0353, Accuracy: 702/1089 (64.4628%)
+___Train Local_ResNet_18,  epoch  37, local model 59, internal_epoch   2,  Average loss: 0.0037, Accuracy: 1042/1089 (95.6841%)
+___Test Local_ResNet_18 poisoned: False, epoch: 37: Average loss: 4.4672, Accuracy: 2420/10000 (24.2000%)
+___Train Local_ResNet_18,  epoch  37, local model 8, internal_epoch   1,  Average loss: 0.0180, Accuracy: 1077/1513 (71.1831%)
+___Train Local_ResNet_18,  epoch  37, local model 8, internal_epoch   2,  Average loss: 0.0042, Accuracy: 1395/1513 (92.2009%)
+___Test Local_ResNet_18 poisoned: False, epoch: 37: Average loss: 2.8882, Accuracy: 3875/10000 (38.7500%)
+___Train Local_ResNet_18,  epoch  37, local model 46, internal_epoch   1,  Average loss: 0.0151, Accuracy: 1460/1904 (76.6807%)
+___Train Local_ResNet_18,  epoch  37, local model 46, internal_epoch   2,  Average loss: 0.0025, Accuracy: 1820/1904 (95.5882%)
+___Test Local_ResNet_18 poisoned: False, epoch: 37: Average loss: 3.1091, Accuracy: 3528/10000 (35.2800%)
+___Train Local_ResNet_18,  epoch  37, local model 98, internal_epoch   1,  Average loss: 0.0570, Accuracy: 114/373 (30.5630%)
+___Train Local_ResNet_18,  epoch  37, local model 98, internal_epoch   2,  Average loss: 0.0149, Accuracy: 290/373 (77.7480%)
+___Test Local_ResNet_18 poisoned: False, epoch: 37: Average loss: 2.2319, Accuracy: 4745/10000 (47.4500%)
+time spent on training: 77.39772319793701
+[foolsgold agg] training data poison_ratio: 0.13134115409004438  data num: [682, 1657, 1645, 708, 818, 2227, 1089, 1513, 1904, 373]
+[foolsgold agg] considering poison per batch poison_fraction: 0.04104411065313887
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 37: Average loss: 1.7755, Accuracy: 5642/10000 (56.4200%)
+___Test Target_ResNet_18 poisoned: True, epoch: 37: Average loss: 10.9828, Accuracy: 13/9950 (0.1307%)
+Done in 141.03181314468384 sec.
+Server Epoch:38 choose agents : [45, 34, 88, 17, 19, 40, 81, 66, 32, 79].
+___Train Local_ResNet_18,  epoch  38, local model 45, internal_epoch   1,  Average loss: 0.0387, Accuracy: 338/669 (50.5232%)
+___Train Local_ResNet_18,  epoch  38, local model 45, internal_epoch   2,  Average loss: 0.0076, Accuracy: 572/669 (85.5007%)
+___Test Local_ResNet_18 poisoned: False, epoch: 38: Average loss: 3.8496, Accuracy: 2658/10000 (26.5800%)
+___Train Local_ResNet_18,  epoch  38, local model 34, internal_epoch   1,  Average loss: 0.0219, Accuracy: 971/1427 (68.0448%)
+___Train Local_ResNet_18,  epoch  38, local model 34, internal_epoch   2,  Average loss: 0.0049, Accuracy: 1309/1427 (91.7309%)
+___Test Local_ResNet_18 poisoned: False, epoch: 38: Average loss: 3.0263, Accuracy: 3672/10000 (36.7200%)
+___Train Local_ResNet_18,  epoch  38, local model 88, internal_epoch   1,  Average loss: 0.0369, Accuracy: 300/603 (49.7512%)
+___Train Local_ResNet_18,  epoch  38, local model 88, internal_epoch   2,  Average loss: 0.0086, Accuracy: 524/603 (86.8988%)
+___Test Local_ResNet_18 poisoned: False, epoch: 38: Average loss: 3.4689, Accuracy: 3143/10000 (31.4300%)
+___Train Local_ResNet_18,  epoch  38, local model 17, internal_epoch   1,  Average loss: 0.0176, Accuracy: 1151/1574 (73.1258%)
+___Train Local_ResNet_18,  epoch  38, local model 17, internal_epoch   2,  Average loss: 0.0030, Accuracy: 1491/1574 (94.7268%)
+___Test Local_ResNet_18 poisoned: False, epoch: 38: Average loss: 3.6527, Accuracy: 3129/10000 (31.2900%)
+___Train Local_ResNet_18,  epoch  38, local model 19, internal_epoch   1,  Average loss: 0.0263, Accuracy: 675/1036 (65.1544%)
+___Train Local_ResNet_18,  epoch  38, local model 19, internal_epoch   2,  Average loss: 0.0030, Accuracy: 992/1036 (95.7529%)
+___Test Local_ResNet_18 poisoned: False, epoch: 38: Average loss: 5.4612, Accuracy: 1678/10000 (16.7800%)
+___Train Local_ResNet_18,  epoch  38, local model 40, internal_epoch   1,  Average loss: 0.0195, Accuracy: 1094/1573 (69.5486%)
+___Train Local_ResNet_18,  epoch  38, local model 40, internal_epoch   2,  Average loss: 0.0040, Accuracy: 1447/1573 (91.9898%)
+___Test Local_ResNet_18 poisoned: False, epoch: 38: Average loss: 3.0838, Accuracy: 3669/10000 (36.6900%)
+___Train Local_ResNet_18,  epoch  38, local model 81, internal_epoch   1,  Average loss: 0.0348, Accuracy: 402/774 (51.9380%)
+___Train Local_ResNet_18,  epoch  38, local model 81, internal_epoch   2,  Average loss: 0.0092, Accuracy: 691/774 (89.2765%)
+___Test Local_ResNet_18 poisoned: False, epoch: 38: Average loss: 4.1030, Accuracy: 2551/10000 (25.5100%)
+___Train Local_ResNet_18,  epoch  38, local model 66, internal_epoch   1,  Average loss: 0.0163, Accuracy: 1017/1402 (72.5392%)
+___Train Local_ResNet_18,  epoch  38, local model 66, internal_epoch   2,  Average loss: 0.0040, Accuracy: 1295/1402 (92.3680%)
+___Test Local_ResNet_18 poisoned: False, epoch: 38: Average loss: 2.7909, Accuracy: 3902/10000 (39.0200%)
+___Train Local_ResNet_18,  epoch  38, local model 32, internal_epoch   1,  Average loss: 0.0359, Accuracy: 372/735 (50.6122%)
+___Train Local_ResNet_18,  epoch  38, local model 32, internal_epoch   2,  Average loss: 0.0019, Accuracy: 715/735 (97.2789%)
+___Test Local_ResNet_18 poisoned: False, epoch: 38: Average loss: 4.8783, Accuracy: 1951/10000 (19.5100%)
+___Train Local_ResNet_18,  epoch  38, local model 79, internal_epoch   1,  Average loss: 0.0579, Accuracy: 69/197 (35.0254%)
+___Train Local_ResNet_18,  epoch  38, local model 79, internal_epoch   2,  Average loss: 0.0398, Accuracy: 112/197 (56.8528%)
+___Test Local_ResNet_18 poisoned: False, epoch: 38: Average loss: 1.9709, Accuracy: 5292/10000 (52.9200%)
+time spent on training: 59.394984006881714
+[foolsgold agg] training data poison_ratio: 0.0  data num: [669, 1427, 603, 1574, 1036, 1573, 774, 1402, 735, 197]
+[foolsgold agg] considering poison per batch poison_fraction: 0.0
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 38: Average loss: 1.7754, Accuracy: 5641/10000 (56.4100%)
+___Test Target_ResNet_18 poisoned: True, epoch: 38: Average loss: 10.9771, Accuracy: 13/9950 (0.1307%)
+Done in 124.05720591545105 sec.
+Server Epoch:39 choose agents : [87, 16, 97, 2, 52, 78, 90, 71, 44, 47].
+___Train Local_ResNet_18,  epoch  39, local model 87, internal_epoch   1,  Average loss: 0.0214, Accuracy: 752/1131 (66.4898%)
+___Train Local_ResNet_18,  epoch  39, local model 87, internal_epoch   2,  Average loss: 0.0027, Accuracy: 1068/1131 (94.4297%)
+___Test Local_ResNet_18 poisoned: False, epoch: 39: Average loss: 3.5745, Accuracy: 2898/10000 (28.9800%)
+___Train Local_ResNet_18,  epoch  39, local model 16, internal_epoch   1,  Average loss: 0.0357, Accuracy: 410/708 (57.9096%)
+___Train Local_ResNet_18,  epoch  39, local model 16, internal_epoch   2,  Average loss: 0.0046, Accuracy: 666/708 (94.0678%)
+___Test Local_ResNet_18 poisoned: False, epoch: 39: Average loss: 4.8355, Accuracy: 2064/10000 (20.6400%)
+___Train Local_ResNet_18,  epoch  39, local model 97, internal_epoch   1,  Average loss: 0.0216, Accuracy: 838/1213 (69.0849%)
+___Train Local_ResNet_18,  epoch  39, local model 97, internal_epoch   2,  Average loss: 0.0031, Accuracy: 1150/1213 (94.8063%)
+___Test Local_ResNet_18 poisoned: False, epoch: 39: Average loss: 3.6408, Accuracy: 2979/10000 (29.7900%)
+___Train Local_ResNet_18,  epoch  39, local model 2, internal_epoch   1,  Average loss: 0.0439, Accuracy: 269/605 (44.4628%)
+___Train Local_ResNet_18,  epoch  39, local model 2, internal_epoch   2,  Average loss: 0.0049, Accuracy: 566/605 (93.5537%)
+___Test Local_ResNet_18 poisoned: False, epoch: 39: Average loss: 4.1659, Accuracy: 2499/10000 (24.9900%)
+___Train Local_ResNet_18,  epoch  39, local model 52, internal_epoch   1,  Average loss: 0.0394, Accuracy: 318/636 (50.0000%)
+___Train Local_ResNet_18,  epoch  39, local model 52, internal_epoch   2,  Average loss: 0.0044, Accuracy: 586/636 (92.1384%)
+___Test Local_ResNet_18 poisoned: False, epoch: 39: Average loss: 6.0332, Accuracy: 1193/10000 (11.9300%)
+___Train Local_ResNet_18,  epoch  39, local model 78, internal_epoch   1,  Average loss: 0.0484, Accuracy: 153/416 (36.7788%)
+___Train Local_ResNet_18,  epoch  39, local model 78, internal_epoch   2,  Average loss: 0.0113, Accuracy: 353/416 (84.8558%)
+___Test Local_ResNet_18 poisoned: False, epoch: 39: Average loss: 2.4248, Accuracy: 4472/10000 (44.7200%)
+___Train Local_ResNet_18,  epoch  39, local model 90, internal_epoch   1,  Average loss: 0.0504, Accuracy: 281/677 (41.5066%)
+___Train Local_ResNet_18,  epoch  39, local model 90, internal_epoch   2,  Average loss: 0.0034, Accuracy: 630/677 (93.0576%)
+___Test Local_ResNet_18 poisoned: False, epoch: 39: Average loss: 7.5007, Accuracy: 697/10000 (6.9700%)
+___Train Local_ResNet_18,  epoch  39, local model 71, internal_epoch   1,  Average loss: 0.0314, Accuracy: 449/818 (54.8900%)
+___Train Local_ResNet_18,  epoch  39, local model 71, internal_epoch   2,  Average loss: 0.0049, Accuracy: 747/818 (91.3203%)
+___Test Local_ResNet_18 poisoned: False, epoch: 39: Average loss: 3.2178, Accuracy: 3525/10000 (35.2500%)
+___Train Local_ResNet_18,  epoch  39, local model 44, internal_epoch   1,  Average loss: 0.0153, Accuracy: 1332/1750 (76.1143%)
+___Train Local_ResNet_18,  epoch  39, local model 44, internal_epoch   2,  Average loss: 0.0028, Accuracy: 1675/1750 (95.7143%)
+___Test Local_ResNet_18 poisoned: False, epoch: 39: Average loss: 2.8562, Accuracy: 4000/10000 (40.0000%)
+___Train Local_ResNet_18,  epoch  39, local model 47, internal_epoch   1,  Average loss: 0.0783, Accuracy: 44/134 (32.8358%)
+___Train Local_ResNet_18,  epoch  39, local model 47, internal_epoch   2,  Average loss: 0.0507, Accuracy: 66/134 (49.2537%)
+___Test Local_ResNet_18 poisoned: False, epoch: 39: Average loss: 1.9300, Accuracy: 5375/10000 (53.7500%)
+time spent on training: 57.73195743560791
+[foolsgold agg] training data poison_ratio: 0.0  data num: [1131, 708, 1213, 605, 636, 416, 677, 818, 1750, 134]
+[foolsgold agg] considering poison per batch poison_fraction: 0.0
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 39: Average loss: 1.7756, Accuracy: 5646/10000 (56.4600%)
+___Test Target_ResNet_18 poisoned: True, epoch: 39: Average loss: 10.9763, Accuracy: 13/9950 (0.1307%)
+Done in 123.00903701782227 sec.
+Server Epoch:40 choose agents : [68, 29, 16, 58, 40, 76, 83, 64, 11, 28].
+___Train Local_ResNet_18,  epoch  40, local model 68, internal_epoch   1,  Average loss: 0.0220, Accuracy: 776/1163 (66.7240%)
+___Train Local_ResNet_18,  epoch  40, local model 68, internal_epoch   2,  Average loss: 0.0046, Accuracy: 1066/1163 (91.6595%)
+___Test Local_ResNet_18 poisoned: False, epoch: 40: Average loss: 3.0091, Accuracy: 3665/10000 (36.6500%)
+___Train Local_ResNet_18,  epoch  40, local model 29, internal_epoch   1,  Average loss: 0.0167, Accuracy: 1058/1440 (73.4722%)
+___Train Local_ResNet_18,  epoch  40, local model 29, internal_epoch   2,  Average loss: 0.0027, Accuracy: 1377/1440 (95.6250%)
+___Test Local_ResNet_18 poisoned: False, epoch: 40: Average loss: 3.7796, Accuracy: 2961/10000 (29.6100%)
+___Train Local_ResNet_18,  epoch  40, local model 16, internal_epoch   1,  Average loss: 0.0344, Accuracy: 401/708 (56.6384%)
+___Train Local_ResNet_18,  epoch  40, local model 16, internal_epoch   2,  Average loss: 0.0050, Accuracy: 659/708 (93.0791%)
+___Test Local_ResNet_18 poisoned: False, epoch: 40: Average loss: 5.0870, Accuracy: 1934/10000 (19.3400%)
+___Train Local_ResNet_18,  epoch  40, local model 58, internal_epoch   1,  Average loss: 0.0346, Accuracy: 420/803 (52.3039%)
+___Train Local_ResNet_18,  epoch  40, local model 58, internal_epoch   2,  Average loss: 0.0069, Accuracy: 699/803 (87.0486%)
+___Test Local_ResNet_18 poisoned: False, epoch: 40: Average loss: 3.5309, Accuracy: 3119/10000 (31.1900%)
+___Train Local_ResNet_18,  epoch  40, local model 40, internal_epoch   1,  Average loss: 0.0185, Accuracy: 1128/1573 (71.7101%)
+___Train Local_ResNet_18,  epoch  40, local model 40, internal_epoch   2,  Average loss: 0.0044, Accuracy: 1436/1573 (91.2905%)
+___Test Local_ResNet_18 poisoned: False, epoch: 40: Average loss: 3.0172, Accuracy: 3800/10000 (38.0000%)
+___Train Local_ResNet_18,  epoch  40, local model 76, internal_epoch   1,  Average loss: 0.0499, Accuracy: 158/466 (33.9056%)
+___Train Local_ResNet_18,  epoch  40, local model 76, internal_epoch   2,  Average loss: 0.0096, Accuracy: 402/466 (86.2661%)
+___Test Local_ResNet_18 poisoned: False, epoch: 40: Average loss: 2.6838, Accuracy: 4079/10000 (40.7900%)
+___Train Local_ResNet_18,  epoch  40, local model 83, internal_epoch   1,  Average loss: 0.0121, Accuracy: 1598/1953 (81.8228%)
+___Train Local_ResNet_18,  epoch  40, local model 83, internal_epoch   2,  Average loss: 0.0024, Accuracy: 1870/1953 (95.7501%)
+___Test Local_ResNet_18 poisoned: False, epoch: 40: Average loss: 2.7457, Accuracy: 3925/10000 (39.2500%)
+___Train Local_ResNet_18,  epoch  40, local model 64, internal_epoch   1,  Average loss: 0.0235, Accuracy: 588/953 (61.6999%)
+___Train Local_ResNet_18,  epoch  40, local model 64, internal_epoch   2,  Average loss: 0.0046, Accuracy: 878/953 (92.1301%)
+___Test Local_ResNet_18 poisoned: False, epoch: 40: Average loss: 3.2964, Accuracy: 3349/10000 (33.4900%)
+___Train Local_ResNet_18,  epoch  40, local model 11, internal_epoch   1,  Average loss: 0.0409, Accuracy: 362/712 (50.8427%)
+___Train Local_ResNet_18,  epoch  40, local model 11, internal_epoch   2,  Average loss: 0.0062, Accuracy: 664/712 (93.2584%)
+___Test Local_ResNet_18 poisoned: False, epoch: 40: Average loss: 5.4201, Accuracy: 1548/10000 (15.4800%)
+___Train Local_ResNet_18,  epoch  40, local model 28, internal_epoch   1,  Average loss: 0.0162, Accuracy: 1191/1581 (75.3321%)
+___Train Local_ResNet_18,  epoch  40, local model 28, internal_epoch   2,  Average loss: 0.0024, Accuracy: 1522/1581 (96.2682%)
+___Test Local_ResNet_18 poisoned: False, epoch: 40: Average loss: 3.0702, Accuracy: 3711/10000 (37.1100%)
+time spent on training: 66.89869499206543
+[foolsgold agg] training data poison_ratio: 0.0  data num: [1163, 1440, 708, 803, 1573, 466, 1953, 953, 712, 1581]
+[foolsgold agg] considering poison per batch poison_fraction: 0.0
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 40: Average loss: 1.7757, Accuracy: 5645/10000 (56.4500%)
+___Test Target_ResNet_18 poisoned: True, epoch: 40: Average loss: 10.9712, Accuracy: 13/9950 (0.1307%)
+Done in 131.85995888710022 sec.
+Server Epoch:41 choose agents : [19, 16, 47, 48, 10, 63, 15, 45, 89, 58].
+___Train Local_ResNet_18,  epoch  41, local model 19, internal_epoch   1,  Average loss: 0.0259, Accuracy: 675/1036 (65.1544%)
+___Train Local_ResNet_18,  epoch  41, local model 19, internal_epoch   2,  Average loss: 0.0031, Accuracy: 983/1036 (94.8842%)
+___Test Local_ResNet_18 poisoned: False, epoch: 41: Average loss: 5.4579, Accuracy: 1749/10000 (17.4900%)
+___Train Local_ResNet_18,  epoch  41, local model 16, internal_epoch   1,  Average loss: 0.0347, Accuracy: 402/708 (56.7797%)
+___Train Local_ResNet_18,  epoch  41, local model 16, internal_epoch   2,  Average loss: 0.0040, Accuracy: 667/708 (94.2090%)
+___Test Local_ResNet_18 poisoned: False, epoch: 41: Average loss: 4.8269, Accuracy: 2099/10000 (20.9900%)
+___Train Local_ResNet_18,  epoch  41, local model 47, internal_epoch   1,  Average loss: 0.0713, Accuracy: 54/134 (40.2985%)
+___Train Local_ResNet_18,  epoch  41, local model 47, internal_epoch   2,  Average loss: 0.0499, Accuracy: 65/134 (48.5075%)
+___Test Local_ResNet_18 poisoned: False, epoch: 41: Average loss: 1.9040, Accuracy: 5476/10000 (54.7600%)
+___Train Local_ResNet_18,  epoch  41, local model 48, internal_epoch   1,  Average loss: 0.0387, Accuracy: 267/631 (42.3138%)
+___Train Local_ResNet_18,  epoch  41, local model 48, internal_epoch   2,  Average loss: 0.0087, Accuracy: 537/631 (85.1030%)
+___Test Local_ResNet_18 poisoned: False, epoch: 41: Average loss: 2.6023, Accuracy: 4205/10000 (42.0500%)
+___Train Local_ResNet_18,  epoch  41, local model 10, internal_epoch   1,  Average loss: 0.0293, Accuracy: 495/861 (57.4913%)
+___Train Local_ResNet_18,  epoch  41, local model 10, internal_epoch   2,  Average loss: 0.0017, Accuracy: 838/861 (97.3287%)
+___Test Local_ResNet_18 poisoned: False, epoch: 41: Average loss: 4.3002, Accuracy: 2597/10000 (25.9700%)
+___Train Local_ResNet_18,  epoch  41, local model 63, internal_epoch   1,  Average loss: 0.0339, Accuracy: 497/888 (55.9685%)
+___Train Local_ResNet_18,  epoch  41, local model 63, internal_epoch   2,  Average loss: 0.0036, Accuracy: 829/888 (93.3559%)
+___Test Local_ResNet_18 poisoned: False, epoch: 41: Average loss: 4.7894, Accuracy: 1865/10000 (18.6500%)
+___Train Local_ResNet_18,  epoch  41, local model 15, internal_epoch   1,  Average loss: 0.0234, Accuracy: 799/1154 (69.2374%)
+___Train Local_ResNet_18,  epoch  41, local model 15, internal_epoch   2,  Average loss: 0.0061, Accuracy: 1093/1154 (94.7140%)
+___Test Local_ResNet_18 poisoned: False, epoch: 41: Average loss: 4.1432, Accuracy: 2612/10000 (26.1200%)
+___Train Local_ResNet_18,  epoch  41, local model 45, internal_epoch   1,  Average loss: 0.0397, Accuracy: 332/669 (49.6263%)
+___Train Local_ResNet_18,  epoch  41, local model 45, internal_epoch   2,  Average loss: 0.0082, Accuracy: 573/669 (85.6502%)
+___Test Local_ResNet_18 poisoned: False, epoch: 41: Average loss: 3.6203, Accuracy: 2911/10000 (29.1100%)
+___Train Local_ResNet_18,  epoch  41, local model 89, internal_epoch   1,  Average loss: 0.0306, Accuracy: 517/896 (57.7009%)
+___Train Local_ResNet_18,  epoch  41, local model 89, internal_epoch   2,  Average loss: 0.0053, Accuracy: 801/896 (89.3973%)
+___Test Local_ResNet_18 poisoned: False, epoch: 41: Average loss: 3.8348, Accuracy: 2650/10000 (26.5000%)
+___Train Local_ResNet_18,  epoch  41, local model 58, internal_epoch   1,  Average loss: 0.0352, Accuracy: 408/803 (50.8095%)
+___Train Local_ResNet_18,  epoch  41, local model 58, internal_epoch   2,  Average loss: 0.0063, Accuracy: 705/803 (87.7958%)
+___Test Local_ResNet_18 poisoned: False, epoch: 41: Average loss: 3.4941, Accuracy: 3158/10000 (31.5800%)
+time spent on training: 53.40077233314514
+[foolsgold agg] training data poison_ratio: 0.0  data num: [1036, 708, 134, 631, 861, 888, 1154, 669, 896, 803]
+[foolsgold agg] considering poison per batch poison_fraction: 0.0
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 41: Average loss: 1.7759, Accuracy: 5640/10000 (56.4000%)
+___Test Target_ResNet_18 poisoned: True, epoch: 41: Average loss: 10.9699, Accuracy: 13/9950 (0.1307%)
+Done in 116.88988542556763 sec.
+Server Epoch:42 choose agents : [20, 40, 10, 65, 34, 98, 99, 32, 67, 94].
+poison local model 20 index 1 
+___Train Local_ResNet_18,  epoch  42, local model 20, internal_epoch   1,  Average loss: 0.0336, Accuracy: 460/807 (57.0012%)
+___Train Local_ResNet_18,  epoch  42, local model 20, internal_epoch   2,  Average loss: 0.0047, Accuracy: 739/807 (91.5737%)
+___Test Local_ResNet_18 poisoned: False, epoch: 42: Average loss: 3.8328, Accuracy: 2427/10000 (24.2700%)
+___Train Local_ResNet_18,  epoch  42, local model 40, internal_epoch   1,  Average loss: 0.0194, Accuracy: 1110/1573 (70.5658%)
+___Train Local_ResNet_18,  epoch  42, local model 40, internal_epoch   2,  Average loss: 0.0043, Accuracy: 1449/1573 (92.1170%)
+___Test Local_ResNet_18 poisoned: False, epoch: 42: Average loss: 3.0736, Accuracy: 3654/10000 (36.5400%)
+___Train Local_ResNet_18,  epoch  42, local model 10, internal_epoch   1,  Average loss: 0.0296, Accuracy: 496/861 (57.6074%)
+___Train Local_ResNet_18,  epoch  42, local model 10, internal_epoch   2,  Average loss: 0.0016, Accuracy: 843/861 (97.9094%)
+___Test Local_ResNet_18 poisoned: False, epoch: 42: Average loss: 4.2701, Accuracy: 2614/10000 (26.1400%)
+___Train Local_ResNet_18,  epoch  42, local model 65, internal_epoch   1,  Average loss: 0.0223, Accuracy: 1024/1475 (69.4237%)
+___Train Local_ResNet_18,  epoch  42, local model 65, internal_epoch   2,  Average loss: 0.0035, Accuracy: 1388/1475 (94.1017%)
+___Test Local_ResNet_18 poisoned: False, epoch: 42: Average loss: 3.5350, Accuracy: 3141/10000 (31.4100%)
+___Train Local_ResNet_18,  epoch  42, local model 34, internal_epoch   1,  Average loss: 0.0231, Accuracy: 981/1427 (68.7456%)
+___Train Local_ResNet_18,  epoch  42, local model 34, internal_epoch   2,  Average loss: 0.0043, Accuracy: 1308/1427 (91.6608%)
+___Test Local_ResNet_18 poisoned: False, epoch: 42: Average loss: 2.9815, Accuracy: 3718/10000 (37.1800%)
+___Train Local_ResNet_18,  epoch  42, local model 98, internal_epoch   1,  Average loss: 0.0567, Accuracy: 110/373 (29.4906%)
+___Train Local_ResNet_18,  epoch  42, local model 98, internal_epoch   2,  Average loss: 0.0154, Accuracy: 295/373 (79.0885%)
+___Test Local_ResNet_18 poisoned: False, epoch: 42: Average loss: 2.2984, Accuracy: 4697/10000 (46.9700%)
+___Train Local_ResNet_18,  epoch  42, local model 99, internal_epoch   1,  Average loss: 0.0305, Accuracy: 438/773 (56.6624%)
+___Train Local_ResNet_18,  epoch  42, local model 99, internal_epoch   2,  Average loss: 0.0086, Accuracy: 717/773 (92.7555%)
+___Test Local_ResNet_18 poisoned: False, epoch: 42: Average loss: 4.6217, Accuracy: 2116/10000 (21.1600%)
+___Train Local_ResNet_18,  epoch  42, local model 32, internal_epoch   1,  Average loss: 0.0350, Accuracy: 379/735 (51.5646%)
+___Train Local_ResNet_18,  epoch  42, local model 32, internal_epoch   2,  Average loss: 0.0025, Accuracy: 711/735 (96.7347%)
+___Test Local_ResNet_18 poisoned: False, epoch: 42: Average loss: 4.6195, Accuracy: 2087/10000 (20.8700%)
+___Train Local_ResNet_18,  epoch  42, local model 67, internal_epoch   1,  Average loss: 0.0495, Accuracy: 149/426 (34.9765%)
+___Train Local_ResNet_18,  epoch  42, local model 67, internal_epoch   2,  Average loss: 0.0109, Accuracy: 372/426 (87.3239%)
+___Test Local_ResNet_18 poisoned: False, epoch: 42: Average loss: 2.5432, Accuracy: 4235/10000 (42.3500%)
+___Train Local_ResNet_18,  epoch  42, local model 94, internal_epoch   1,  Average loss: 0.0142, Accuracy: 1292/1662 (77.7377%)
+___Train Local_ResNet_18,  epoch  42, local model 94, internal_epoch   2,  Average loss: 0.0025, Accuracy: 1585/1662 (95.3670%)
+___Test Local_ResNet_18 poisoned: False, epoch: 42: Average loss: 2.7831, Accuracy: 3934/10000 (39.3400%)
+time spent on training: 67.15348172187805
+[foolsgold agg] training data poison_ratio: 0.07980617088607594  data num: [807, 1573, 861, 1475, 1427, 373, 773, 735, 426, 1662]
+[foolsgold agg] considering poison per batch poison_fraction: 0.024939428401898733
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 42: Average loss: 1.7757, Accuracy: 5643/10000 (56.4300%)
+___Test Target_ResNet_18 poisoned: True, epoch: 42: Average loss: 10.9600, Accuracy: 13/9950 (0.1307%)
+Done in 131.32146668434143 sec.
+Server Epoch:43 choose agents : [31, 73, 6, 60, 4, 48, 89, 93, 39, 81].
+___Train Local_ResNet_18,  epoch  43, local model 31, internal_epoch   1,  Average loss: 0.0539, Accuracy: 127/460 (27.6087%)
+___Train Local_ResNet_18,  epoch  43, local model 31, internal_epoch   2,  Average loss: 0.0080, Accuracy: 416/460 (90.4348%)
+___Test Local_ResNet_18 poisoned: False, epoch: 43: Average loss: 3.2943, Accuracy: 3271/10000 (32.7100%)
+___Train Local_ResNet_18,  epoch  43, local model 73, internal_epoch   1,  Average loss: 0.0250, Accuracy: 582/938 (62.0469%)
+___Train Local_ResNet_18,  epoch  43, local model 73, internal_epoch   2,  Average loss: 0.0035, Accuracy: 874/938 (93.1770%)
+___Test Local_ResNet_18 poisoned: False, epoch: 43: Average loss: 3.2378, Accuracy: 3629/10000 (36.2900%)
+___Train Local_ResNet_18,  epoch  43, local model 6, internal_epoch   1,  Average loss: 0.0157, Accuracy: 1494/1956 (76.3804%)
+___Train Local_ResNet_18,  epoch  43, local model 6, internal_epoch   2,  Average loss: 0.0022, Accuracy: 1878/1956 (96.0123%)
+___Test Local_ResNet_18 poisoned: False, epoch: 43: Average loss: 3.2622, Accuracy: 3290/10000 (32.9000%)
+___Train Local_ResNet_18,  epoch  43, local model 60, internal_epoch   1,  Average loss: 0.0156, Accuracy: 1728/2227 (77.5932%)
+___Train Local_ResNet_18,  epoch  43, local model 60, internal_epoch   2,  Average loss: 0.0023, Accuracy: 2127/2227 (95.5097%)
+___Test Local_ResNet_18 poisoned: False, epoch: 43: Average loss: 3.2045, Accuracy: 3420/10000 (34.2000%)
+___Train Local_ResNet_18,  epoch  43, local model 4, internal_epoch   1,  Average loss: 0.0298, Accuracy: 520/901 (57.7137%)
+___Train Local_ResNet_18,  epoch  43, local model 4, internal_epoch   2,  Average loss: 0.0057, Accuracy: 805/901 (89.3452%)
+___Test Local_ResNet_18 poisoned: False, epoch: 43: Average loss: 3.7690, Accuracy: 2986/10000 (29.8600%)
+___Train Local_ResNet_18,  epoch  43, local model 48, internal_epoch   1,  Average loss: 0.0396, Accuracy: 274/631 (43.4231%)
+___Train Local_ResNet_18,  epoch  43, local model 48, internal_epoch   2,  Average loss: 0.0083, Accuracy: 548/631 (86.8463%)
+___Test Local_ResNet_18 poisoned: False, epoch: 43: Average loss: 2.5673, Accuracy: 4245/10000 (42.4500%)
+___Train Local_ResNet_18,  epoch  43, local model 89, internal_epoch   1,  Average loss: 0.0292, Accuracy: 520/896 (58.0357%)
+___Train Local_ResNet_18,  epoch  43, local model 89, internal_epoch   2,  Average loss: 0.0057, Accuracy: 796/896 (88.8393%)
+___Test Local_ResNet_18 poisoned: False, epoch: 43: Average loss: 4.0874, Accuracy: 2464/10000 (24.6400%)
+___Train Local_ResNet_18,  epoch  43, local model 93, internal_epoch   1,  Average loss: 0.0177, Accuracy: 1293/1742 (74.2250%)
+___Train Local_ResNet_18,  epoch  43, local model 93, internal_epoch   2,  Average loss: 0.0027, Accuracy: 1668/1742 (95.7520%)
+___Test Local_ResNet_18 poisoned: False, epoch: 43: Average loss: 3.0858, Accuracy: 3520/10000 (35.2000%)
+___Train Local_ResNet_18,  epoch  43, local model 39, internal_epoch   1,  Average loss: 0.0273, Accuracy: 632/1013 (62.3889%)
+___Train Local_ResNet_18,  epoch  43, local model 39, internal_epoch   2,  Average loss: 0.0031, Accuracy: 956/1013 (94.3731%)
+___Test Local_ResNet_18 poisoned: False, epoch: 43: Average loss: 4.2810, Accuracy: 2326/10000 (23.2600%)
+___Train Local_ResNet_18,  epoch  43, local model 81, internal_epoch   1,  Average loss: 0.0371, Accuracy: 394/774 (50.9044%)
+___Train Local_ResNet_18,  epoch  43, local model 81, internal_epoch   2,  Average loss: 0.0063, Accuracy: 698/774 (90.1809%)
+___Test Local_ResNet_18 poisoned: False, epoch: 43: Average loss: 3.8627, Accuracy: 2721/10000 (27.2100%)
+time spent on training: 55.29068207740784
+[foolsgold agg] training data poison_ratio: 0.0  data num: [460, 938, 1956, 2227, 901, 631, 896, 1742, 1013, 774]
+[foolsgold agg] considering poison per batch poison_fraction: 0.0
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 43: Average loss: 1.7757, Accuracy: 5636/10000 (56.3600%)
+___Test Target_ResNet_18 poisoned: True, epoch: 43: Average loss: 10.9537, Accuracy: 13/9950 (0.1307%)
+Done in 119.54556059837341 sec.
+Server Epoch:44 choose agents : [43, 92, 21, 72, 47, 8, 16, 61, 50, 1].
+___Train Local_ResNet_18,  epoch  44, local model 43, internal_epoch   1,  Average loss: 0.0354, Accuracy: 495/946 (52.3256%)
+___Train Local_ResNet_18,  epoch  44, local model 43, internal_epoch   2,  Average loss: 0.0047, Accuracy: 861/946 (91.0148%)
+___Test Local_ResNet_18 poisoned: False, epoch: 44: Average loss: 3.4464, Accuracy: 3182/10000 (31.8200%)
+___Train Local_ResNet_18,  epoch  44, local model 92, internal_epoch   1,  Average loss: 0.0182, Accuracy: 1247/1715 (72.7114%)
+___Train Local_ResNet_18,  epoch  44, local model 92, internal_epoch   2,  Average loss: 0.0031, Accuracy: 1611/1715 (93.9359%)
+___Test Local_ResNet_18 poisoned: False, epoch: 44: Average loss: 3.5235, Accuracy: 3155/10000 (31.5500%)
+___Train Local_ResNet_18,  epoch  44, local model 21, internal_epoch   1,  Average loss: 0.0152, Accuracy: 1480/1949 (75.9364%)
+___Train Local_ResNet_18,  epoch  44, local model 21, internal_epoch   2,  Average loss: 0.0034, Accuracy: 1826/1949 (93.6891%)
+___Test Local_ResNet_18 poisoned: False, epoch: 44: Average loss: 3.1898, Accuracy: 3444/10000 (34.4400%)
+___Train Local_ResNet_18,  epoch  44, local model 72, internal_epoch   1,  Average loss: 0.0245, Accuracy: 804/1241 (64.7865%)
+___Train Local_ResNet_18,  epoch  44, local model 72, internal_epoch   2,  Average loss: 0.0049, Accuracy: 1123/1241 (90.4915%)
+___Test Local_ResNet_18 poisoned: False, epoch: 44: Average loss: 3.1489, Accuracy: 3636/10000 (36.3600%)
+___Train Local_ResNet_18,  epoch  44, local model 47, internal_epoch   1,  Average loss: 0.0751, Accuracy: 49/134 (36.5672%)
+___Train Local_ResNet_18,  epoch  44, local model 47, internal_epoch   2,  Average loss: 0.0554, Accuracy: 67/134 (50.0000%)
+___Test Local_ResNet_18 poisoned: False, epoch: 44: Average loss: 1.9213, Accuracy: 5423/10000 (54.2300%)
+___Train Local_ResNet_18,  epoch  44, local model 8, internal_epoch   1,  Average loss: 0.0184, Accuracy: 1077/1513 (71.1831%)
+___Train Local_ResNet_18,  epoch  44, local model 8, internal_epoch   2,  Average loss: 0.0041, Accuracy: 1407/1513 (92.9941%)
+___Test Local_ResNet_18 poisoned: False, epoch: 44: Average loss: 2.9251, Accuracy: 3753/10000 (37.5300%)
+___Train Local_ResNet_18,  epoch  44, local model 16, internal_epoch   1,  Average loss: 0.0330, Accuracy: 406/708 (57.3446%)
+___Train Local_ResNet_18,  epoch  44, local model 16, internal_epoch   2,  Average loss: 0.0080, Accuracy: 655/708 (92.5141%)
+___Test Local_ResNet_18 poisoned: False, epoch: 44: Average loss: 5.0813, Accuracy: 1920/10000 (19.2000%)
+___Train Local_ResNet_18,  epoch  44, local model 61, internal_epoch   1,  Average loss: 0.0864, Accuracy: 20/85 (23.5294%)
+___Train Local_ResNet_18,  epoch  44, local model 61, internal_epoch   2,  Average loss: 0.0800, Accuracy: 26/85 (30.5882%)
+___Test Local_ResNet_18 poisoned: False, epoch: 44: Average loss: 1.8323, Accuracy: 5547/10000 (55.4700%)
+___Train Local_ResNet_18,  epoch  44, local model 50, internal_epoch   1,  Average loss: 0.0310, Accuracy: 447/809 (55.2534%)
+___Train Local_ResNet_18,  epoch  44, local model 50, internal_epoch   2,  Average loss: 0.0032, Accuracy: 773/809 (95.5501%)
+___Test Local_ResNet_18 poisoned: False, epoch: 44: Average loss: 3.7036, Accuracy: 2845/10000 (28.4500%)
+___Train Local_ResNet_18,  epoch  44, local model 1, internal_epoch   1,  Average loss: 0.0318, Accuracy: 524/928 (56.4655%)
+___Train Local_ResNet_18,  epoch  44, local model 1, internal_epoch   2,  Average loss: 0.0041, Accuracy: 868/928 (93.5345%)
+___Test Local_ResNet_18 poisoned: False, epoch: 44: Average loss: 4.2608, Accuracy: 2497/10000 (24.9700%)
+time spent on training: 63.5933735370636
+[foolsgold agg] training data poison_ratio: 0.0  data num: [946, 1715, 1949, 1241, 134, 1513, 708, 85, 809, 928]
+[foolsgold agg] considering poison per batch poison_fraction: 0.0
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 44: Average loss: 1.7757, Accuracy: 5640/10000 (56.4000%)
+___Test Target_ResNet_18 poisoned: True, epoch: 44: Average loss: 10.9518, Accuracy: 13/9950 (0.1307%)
+Done in 128.6612992286682 sec.
+Server Epoch:45 choose agents : [21, 62, 49, 76, 10, 52, 23, 19, 66, 13].
+___Train Local_ResNet_18,  epoch  45, local model 21, internal_epoch   1,  Average loss: 0.0147, Accuracy: 1511/1949 (77.5269%)
+___Train Local_ResNet_18,  epoch  45, local model 21, internal_epoch   2,  Average loss: 0.0033, Accuracy: 1827/1949 (93.7404%)
+___Test Local_ResNet_18 poisoned: False, epoch: 45: Average loss: 3.1198, Accuracy: 3479/10000 (34.7900%)
+___Train Local_ResNet_18,  epoch  45, local model 62, internal_epoch   1,  Average loss: 0.0419, Accuracy: 234/568 (41.1972%)
+___Train Local_ResNet_18,  epoch  45, local model 62, internal_epoch   2,  Average loss: 0.0070, Accuracy: 509/568 (89.6127%)
+___Test Local_ResNet_18 poisoned: False, epoch: 45: Average loss: 3.6348, Accuracy: 3052/10000 (30.5200%)
+___Train Local_ResNet_18,  epoch  45, local model 49, internal_epoch   1,  Average loss: 0.0445, Accuracy: 162/440 (36.8182%)
+___Train Local_ResNet_18,  epoch  45, local model 49, internal_epoch   2,  Average loss: 0.0116, Accuracy: 373/440 (84.7727%)
+___Test Local_ResNet_18 poisoned: False, epoch: 45: Average loss: 2.3312, Accuracy: 4657/10000 (46.5700%)
+___Train Local_ResNet_18,  epoch  45, local model 76, internal_epoch   1,  Average loss: 0.0504, Accuracy: 162/466 (34.7639%)
+___Train Local_ResNet_18,  epoch  45, local model 76, internal_epoch   2,  Average loss: 0.0089, Accuracy: 402/466 (86.2661%)
+___Test Local_ResNet_18 poisoned: False, epoch: 45: Average loss: 2.6824, Accuracy: 4101/10000 (41.0100%)
+___Train Local_ResNet_18,  epoch  45, local model 10, internal_epoch   1,  Average loss: 0.0301, Accuracy: 494/861 (57.3751%)
+___Train Local_ResNet_18,  epoch  45, local model 10, internal_epoch   2,  Average loss: 0.0019, Accuracy: 834/861 (96.8641%)
+___Test Local_ResNet_18 poisoned: False, epoch: 45: Average loss: 4.3598, Accuracy: 2480/10000 (24.8000%)
+___Train Local_ResNet_18,  epoch  45, local model 52, internal_epoch   1,  Average loss: 0.0399, Accuracy: 310/636 (48.7421%)
+___Train Local_ResNet_18,  epoch  45, local model 52, internal_epoch   2,  Average loss: 0.0045, Accuracy: 584/636 (91.8239%)
+___Test Local_ResNet_18 poisoned: False, epoch: 45: Average loss: 6.1499, Accuracy: 1158/10000 (11.5800%)
+___Train Local_ResNet_18,  epoch  45, local model 23, internal_epoch   1,  Average loss: 0.0420, Accuracy: 355/715 (49.6503%)
+___Train Local_ResNet_18,  epoch  45, local model 23, internal_epoch   2,  Average loss: 0.0071, Accuracy: 632/715 (88.3916%)
+___Test Local_ResNet_18 poisoned: False, epoch: 45: Average loss: 4.1653, Accuracy: 2394/10000 (23.9400%)
+___Train Local_ResNet_18,  epoch  45, local model 19, internal_epoch   1,  Average loss: 0.0248, Accuracy: 687/1036 (66.3127%)
+___Train Local_ResNet_18,  epoch  45, local model 19, internal_epoch   2,  Average loss: 0.0028, Accuracy: 992/1036 (95.7529%)
+___Test Local_ResNet_18 poisoned: False, epoch: 45: Average loss: 5.3347, Accuracy: 1827/10000 (18.2700%)
+___Train Local_ResNet_18,  epoch  45, local model 66, internal_epoch   1,  Average loss: 0.0166, Accuracy: 1029/1402 (73.3951%)
+___Train Local_ResNet_18,  epoch  45, local model 66, internal_epoch   2,  Average loss: 0.0036, Accuracy: 1309/1402 (93.3666%)
+___Test Local_ResNet_18 poisoned: False, epoch: 45: Average loss: 2.7859, Accuracy: 3961/10000 (39.6100%)
+___Train Local_ResNet_18,  epoch  45, local model 13, internal_epoch   1,  Average loss: 0.0149, Accuracy: 1294/1645 (78.6626%)
+___Train Local_ResNet_18,  epoch  45, local model 13, internal_epoch   2,  Average loss: 0.0029, Accuracy: 1577/1645 (95.8663%)
+___Test Local_ResNet_18 poisoned: False, epoch: 45: Average loss: 2.7147, Accuracy: 4058/10000 (40.5800%)
+time spent on training: 57.22294855117798
+[foolsgold agg] training data poison_ratio: 0.0  data num: [1949, 568, 440, 466, 861, 636, 715, 1036, 1402, 1645]
+[foolsgold agg] considering poison per batch poison_fraction: 0.0
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 45: Average loss: 1.7758, Accuracy: 5643/10000 (56.4300%)
+___Test Target_ResNet_18 poisoned: True, epoch: 45: Average loss: 10.9503, Accuracy: 13/9950 (0.1307%)
+Done in 120.9473385810852 sec.
+Server Epoch:46 choose agents : [20, 3, 58, 72, 60, 96, 31, 17, 10, 65].
+poison local model 20 index 1 
+___Train Local_ResNet_18,  epoch  46, local model 20, internal_epoch   1,  Average loss: 0.0329, Accuracy: 457/807 (56.6295%)
+___Train Local_ResNet_18,  epoch  46, local model 20, internal_epoch   2,  Average loss: 0.0056, Accuracy: 727/807 (90.0867%)
+___Test Local_ResNet_18 poisoned: False, epoch: 46: Average loss: 3.8429, Accuracy: 2447/10000 (24.4700%)
+___Train Local_ResNet_18,  epoch  46, local model 3, internal_epoch   1,  Average loss: 0.0308, Accuracy: 433/781 (55.4417%)
+___Train Local_ResNet_18,  epoch  46, local model 3, internal_epoch   2,  Average loss: 0.0039, Accuracy: 738/781 (94.4942%)
+___Test Local_ResNet_18 poisoned: False, epoch: 46: Average loss: 2.9449, Accuracy: 3828/10000 (38.2800%)
+___Train Local_ResNet_18,  epoch  46, local model 58, internal_epoch   1,  Average loss: 0.0341, Accuracy: 409/803 (50.9340%)
+___Train Local_ResNet_18,  epoch  46, local model 58, internal_epoch   2,  Average loss: 0.0069, Accuracy: 694/803 (86.4259%)
+___Test Local_ResNet_18 poisoned: False, epoch: 46: Average loss: 3.6150, Accuracy: 3068/10000 (30.6800%)
+___Train Local_ResNet_18,  epoch  46, local model 72, internal_epoch   1,  Average loss: 0.0253, Accuracy: 789/1241 (63.5778%)
+___Train Local_ResNet_18,  epoch  46, local model 72, internal_epoch   2,  Average loss: 0.0049, Accuracy: 1129/1241 (90.9750%)
+___Test Local_ResNet_18 poisoned: False, epoch: 46: Average loss: 3.1520, Accuracy: 3577/10000 (35.7700%)
+___Train Local_ResNet_18,  epoch  46, local model 60, internal_epoch   1,  Average loss: 0.0154, Accuracy: 1710/2227 (76.7849%)
+___Train Local_ResNet_18,  epoch  46, local model 60, internal_epoch   2,  Average loss: 0.0023, Accuracy: 2127/2227 (95.5097%)
+___Test Local_ResNet_18 poisoned: False, epoch: 46: Average loss: 3.1795, Accuracy: 3456/10000 (34.5600%)
+___Train Local_ResNet_18,  epoch  46, local model 96, internal_epoch   1,  Average loss: 0.0553, Accuracy: 94/311 (30.2251%)
+___Train Local_ResNet_18,  epoch  46, local model 96, internal_epoch   2,  Average loss: 0.0226, Accuracy: 205/311 (65.9164%)
+___Test Local_ResNet_18 poisoned: False, epoch: 46: Average loss: 2.0701, Accuracy: 5045/10000 (50.4500%)
+___Train Local_ResNet_18,  epoch  46, local model 31, internal_epoch   1,  Average loss: 0.0523, Accuracy: 141/460 (30.6522%)
+___Train Local_ResNet_18,  epoch  46, local model 31, internal_epoch   2,  Average loss: 0.0071, Accuracy: 421/460 (91.5217%)
+___Test Local_ResNet_18 poisoned: False, epoch: 46: Average loss: 3.2367, Accuracy: 3354/10000 (33.5400%)
+___Train Local_ResNet_18,  epoch  46, local model 17, internal_epoch   1,  Average loss: 0.0183, Accuracy: 1156/1574 (73.4435%)
+___Train Local_ResNet_18,  epoch  46, local model 17, internal_epoch   2,  Average loss: 0.0024, Accuracy: 1506/1574 (95.6798%)
+___Test Local_ResNet_18 poisoned: False, epoch: 46: Average loss: 3.7054, Accuracy: 3061/10000 (30.6100%)
+___Train Local_ResNet_18,  epoch  46, local model 10, internal_epoch   1,  Average loss: 0.0280, Accuracy: 509/861 (59.1173%)
+___Train Local_ResNet_18,  epoch  46, local model 10, internal_epoch   2,  Average loss: 0.0016, Accuracy: 840/861 (97.5610%)
+___Test Local_ResNet_18 poisoned: False, epoch: 46: Average loss: 4.3741, Accuracy: 2558/10000 (25.5800%)
+___Train Local_ResNet_18,  epoch  46, local model 65, internal_epoch   1,  Average loss: 0.0252, Accuracy: 1021/1475 (69.2203%)
+___Train Local_ResNet_18,  epoch  46, local model 65, internal_epoch   2,  Average loss: 0.0029, Accuracy: 1408/1475 (95.4576%)
+___Test Local_ResNet_18 poisoned: False, epoch: 46: Average loss: 3.3116, Accuracy: 3403/10000 (34.0300%)
+time spent on training: 73.23092818260193
+[foolsgold agg] training data poison_ratio: 0.07656546489563568  data num: [807, 781, 803, 1241, 2227, 311, 460, 1574, 861, 1475]
+[foolsgold agg] considering poison per batch poison_fraction: 0.023926707779886147
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 46: Average loss: 1.7758, Accuracy: 5643/10000 (56.4300%)
+___Test Target_ResNet_18 poisoned: True, epoch: 46: Average loss: 10.9439, Accuracy: 13/9950 (0.1307%)
+Done in 137.45853519439697 sec.
+Server Epoch:47 choose agents : [30, 53, 51, 7, 35, 80, 34, 13, 63, 74].
+___Train Local_ResNet_18,  epoch  47, local model 30, internal_epoch   1,  Average loss: 0.0454, Accuracy: 191/486 (39.3004%)
+___Train Local_ResNet_18,  epoch  47, local model 30, internal_epoch   2,  Average loss: 0.0052, Accuracy: 448/486 (92.1811%)
+___Test Local_ResNet_18 poisoned: False, epoch: 47: Average loss: 3.1477, Accuracy: 3672/10000 (36.7200%)
+___Train Local_ResNet_18,  epoch  47, local model 53, internal_epoch   1,  Average loss: 0.0400, Accuracy: 389/813 (47.8475%)
+___Train Local_ResNet_18,  epoch  47, local model 53, internal_epoch   2,  Average loss: 0.0049, Accuracy: 737/813 (90.6519%)
+___Test Local_ResNet_18 poisoned: False, epoch: 47: Average loss: 7.3318, Accuracy: 636/10000 (6.3600%)
+___Train Local_ResNet_18,  epoch  47, local model 51, internal_epoch   1,  Average loss: 0.0249, Accuracy: 671/1049 (63.9657%)
+___Train Local_ResNet_18,  epoch  47, local model 51, internal_epoch   2,  Average loss: 0.0038, Accuracy: 983/1049 (93.7083%)
+___Test Local_ResNet_18 poisoned: False, epoch: 47: Average loss: 3.3692, Accuracy: 3217/10000 (32.1700%)
+___Train Local_ResNet_18,  epoch  47, local model 7, internal_epoch   1,  Average loss: 0.0323, Accuracy: 503/891 (56.4534%)
+___Train Local_ResNet_18,  epoch  47, local model 7, internal_epoch   2,  Average loss: 0.0048, Accuracy: 818/891 (91.8070%)
+___Test Local_ResNet_18 poisoned: False, epoch: 47: Average loss: 4.7881, Accuracy: 2160/10000 (21.6000%)
+___Train Local_ResNet_18,  epoch  47, local model 35, internal_epoch   1,  Average loss: 0.0643, Accuracy: 70/271 (25.8303%)
+___Train Local_ResNet_18,  epoch  47, local model 35, internal_epoch   2,  Average loss: 0.0215, Accuracy: 191/271 (70.4797%)
+___Test Local_ResNet_18 poisoned: False, epoch: 47: Average loss: 2.2093, Accuracy: 4902/10000 (49.0200%)
+___Train Local_ResNet_18,  epoch  47, local model 80, internal_epoch   1,  Average loss: 0.0410, Accuracy: 290/682 (42.5220%)
+___Train Local_ResNet_18,  epoch  47, local model 80, internal_epoch   2,  Average loss: 0.0060, Accuracy: 618/682 (90.6158%)
+___Test Local_ResNet_18 poisoned: False, epoch: 47: Average loss: 3.4645, Accuracy: 3276/10000 (32.7600%)
+___Train Local_ResNet_18,  epoch  47, local model 34, internal_epoch   1,  Average loss: 0.0219, Accuracy: 985/1427 (69.0259%)
+___Train Local_ResNet_18,  epoch  47, local model 34, internal_epoch   2,  Average loss: 0.0047, Accuracy: 1316/1427 (92.2214%)
+___Test Local_ResNet_18 poisoned: False, epoch: 47: Average loss: 3.0493, Accuracy: 3673/10000 (36.7300%)
+___Train Local_ResNet_18,  epoch  47, local model 13, internal_epoch   1,  Average loss: 0.0151, Accuracy: 1282/1645 (77.9331%)
+___Train Local_ResNet_18,  epoch  47, local model 13, internal_epoch   2,  Average loss: 0.0027, Accuracy: 1576/1645 (95.8055%)
+___Test Local_ResNet_18 poisoned: False, epoch: 47: Average loss: 2.6790, Accuracy: 4060/10000 (40.6000%)
+___Train Local_ResNet_18,  epoch  47, local model 63, internal_epoch   1,  Average loss: 0.0332, Accuracy: 480/888 (54.0541%)
+___Train Local_ResNet_18,  epoch  47, local model 63, internal_epoch   2,  Average loss: 0.0035, Accuracy: 841/888 (94.7072%)
+___Test Local_ResNet_18 poisoned: False, epoch: 47: Average loss: 4.8973, Accuracy: 1793/10000 (17.9300%)
+poison local model 74 index 2 
+___Train Local_ResNet_18,  epoch  47, local model 74, internal_epoch   1,  Average loss: 0.0171, Accuracy: 1153/1552 (74.2912%)
+___Train Local_ResNet_18,  epoch  47, local model 74, internal_epoch   2,  Average loss: 0.0024, Accuracy: 1484/1552 (95.6186%)
+___Test Local_ResNet_18 poisoned: False, epoch: 47: Average loss: 4.5470, Accuracy: 2284/10000 (22.8400%)
+time spent on training: 64.81688666343689
+[foolsgold agg] training data poison_ratio: 0.15993404781533388  data num: [486, 813, 1049, 891, 271, 682, 1427, 1645, 888, 1552]
+[foolsgold agg] considering poison per batch poison_fraction: 0.04997938994229184
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 47: Average loss: 1.7760, Accuracy: 5644/10000 (56.4400%)
+___Test Target_ResNet_18 poisoned: True, epoch: 47: Average loss: 10.9463, Accuracy: 13/9950 (0.1307%)
+Done in 129.29158663749695 sec.
+Server Epoch:48 choose agents : [43, 74, 38, 48, 4, 83, 0, 31, 51, 87].
+___Train Local_ResNet_18,  epoch  48, local model 43, internal_epoch   1,  Average loss: 0.0342, Accuracy: 515/946 (54.4397%)
+___Train Local_ResNet_18,  epoch  48, local model 43, internal_epoch   2,  Average loss: 0.0045, Accuracy: 855/946 (90.3805%)
+___Test Local_ResNet_18 poisoned: False, epoch: 48: Average loss: 3.3835, Accuracy: 3343/10000 (33.4300%)
+poison local model 74 index 2 
+___Train Local_ResNet_18,  epoch  48, local model 74, internal_epoch   1,  Average loss: 0.0173, Accuracy: 1118/1552 (72.0361%)
+___Train Local_ResNet_18,  epoch  48, local model 74, internal_epoch   2,  Average loss: 0.0020, Accuracy: 1494/1552 (96.2629%)
+___Test Local_ResNet_18 poisoned: False, epoch: 48: Average loss: 4.5653, Accuracy: 2310/10000 (23.1000%)
+___Train Local_ResNet_18,  epoch  48, local model 38, internal_epoch   1,  Average loss: 0.0198, Accuracy: 808/1131 (71.4412%)
+___Train Local_ResNet_18,  epoch  48, local model 38, internal_epoch   2,  Average loss: 0.0026, Accuracy: 1085/1131 (95.9328%)
+___Test Local_ResNet_18 poisoned: False, epoch: 48: Average loss: 3.4376, Accuracy: 3234/10000 (32.3400%)
+___Train Local_ResNet_18,  epoch  48, local model 48, internal_epoch   1,  Average loss: 0.0389, Accuracy: 271/631 (42.9477%)
+___Train Local_ResNet_18,  epoch  48, local model 48, internal_epoch   2,  Average loss: 0.0081, Accuracy: 551/631 (87.3217%)
+___Test Local_ResNet_18 poisoned: False, epoch: 48: Average loss: 2.5970, Accuracy: 4247/10000 (42.4700%)
+___Train Local_ResNet_18,  epoch  48, local model 4, internal_epoch   1,  Average loss: 0.0320, Accuracy: 531/901 (58.9345%)
+___Train Local_ResNet_18,  epoch  48, local model 4, internal_epoch   2,  Average loss: 0.0055, Accuracy: 827/901 (91.7869%)
+___Test Local_ResNet_18 poisoned: False, epoch: 48: Average loss: 3.6736, Accuracy: 3080/10000 (30.8000%)
+___Train Local_ResNet_18,  epoch  48, local model 83, internal_epoch   1,  Average loss: 0.0129, Accuracy: 1563/1953 (80.0307%)
+___Train Local_ResNet_18,  epoch  48, local model 83, internal_epoch   2,  Average loss: 0.0023, Accuracy: 1878/1953 (96.1598%)
+___Test Local_ResNet_18 poisoned: False, epoch: 48: Average loss: 2.8440, Accuracy: 3836/10000 (38.3600%)
+poison local model 0 index 0 
+___Train Local_ResNet_18,  epoch  48, local model 0, internal_epoch   1,  Average loss: 0.0247, Accuracy: 1027/1657 (61.9795%)
+___Train Local_ResNet_18,  epoch  48, local model 0, internal_epoch   2,  Average loss: 0.0058, Accuracy: 1454/1657 (87.7489%)
+___Test Local_ResNet_18 poisoned: False, epoch: 48: Average loss: 3.2277, Accuracy: 3414/10000 (34.1400%)
+___Train Local_ResNet_18,  epoch  48, local model 31, internal_epoch   1,  Average loss: 0.0512, Accuracy: 129/460 (28.0435%)
+___Train Local_ResNet_18,  epoch  48, local model 31, internal_epoch   2,  Average loss: 0.0084, Accuracy: 416/460 (90.4348%)
+___Test Local_ResNet_18 poisoned: False, epoch: 48: Average loss: 3.2563, Accuracy: 3319/10000 (33.1900%)
+___Train Local_ResNet_18,  epoch  48, local model 51, internal_epoch   1,  Average loss: 0.0247, Accuracy: 657/1049 (62.6311%)
+___Train Local_ResNet_18,  epoch  48, local model 51, internal_epoch   2,  Average loss: 0.0034, Accuracy: 983/1049 (93.7083%)
+___Test Local_ResNet_18 poisoned: False, epoch: 48: Average loss: 3.4848, Accuracy: 3051/10000 (30.5100%)
+___Train Local_ResNet_18,  epoch  48, local model 87, internal_epoch   1,  Average loss: 0.0219, Accuracy: 738/1131 (65.2520%)
+___Train Local_ResNet_18,  epoch  48, local model 87, internal_epoch   2,  Average loss: 0.0029, Accuracy: 1068/1131 (94.4297%)
+___Test Local_ResNet_18 poisoned: False, epoch: 48: Average loss: 3.3826, Accuracy: 3141/10000 (31.4100%)
+time spent on training: 84.1370198726654
+[foolsgold agg] training data poison_ratio: 0.28121987555867145  data num: [946, 1552, 1131, 631, 901, 1953, 1657, 460, 1049, 1131]
+[foolsgold agg] considering poison per batch poison_fraction: 0.08788121111208483
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 48: Average loss: 1.7760, Accuracy: 5647/10000 (56.4700%)
+___Test Target_ResNet_18 poisoned: True, epoch: 48: Average loss: 10.9470, Accuracy: 13/9950 (0.1307%)
+Done in 150.22030425071716 sec.
+Server Epoch:49 choose agents : [65, 55, 94, 81, 52, 3, 37, 13, 60, 2].
+___Train Local_ResNet_18,  epoch  49, local model 65, internal_epoch   1,  Average loss: 0.0238, Accuracy: 1048/1475 (71.0508%)
+___Train Local_ResNet_18,  epoch  49, local model 65, internal_epoch   2,  Average loss: 0.0033, Accuracy: 1391/1475 (94.3051%)
+___Test Local_ResNet_18 poisoned: False, epoch: 49: Average loss: 3.6232, Accuracy: 3048/10000 (30.4800%)
+___Train Local_ResNet_18,  epoch  49, local model 55, internal_epoch   1,  Average loss: 0.0278, Accuracy: 641/1071 (59.8506%)
+___Train Local_ResNet_18,  epoch  49, local model 55, internal_epoch   2,  Average loss: 0.0035, Accuracy: 999/1071 (93.2773%)
+___Test Local_ResNet_18 poisoned: False, epoch: 49: Average loss: 4.1648, Accuracy: 2469/10000 (24.6900%)
+___Train Local_ResNet_18,  epoch  49, local model 94, internal_epoch   1,  Average loss: 0.0145, Accuracy: 1280/1662 (77.0156%)
+___Train Local_ResNet_18,  epoch  49, local model 94, internal_epoch   2,  Average loss: 0.0025, Accuracy: 1592/1662 (95.7882%)
+___Test Local_ResNet_18 poisoned: False, epoch: 49: Average loss: 2.8178, Accuracy: 3873/10000 (38.7300%)
+___Train Local_ResNet_18,  epoch  49, local model 81, internal_epoch   1,  Average loss: 0.0374, Accuracy: 404/774 (52.1964%)
+___Train Local_ResNet_18,  epoch  49, local model 81, internal_epoch   2,  Average loss: 0.0060, Accuracy: 701/774 (90.5685%)
+___Test Local_ResNet_18 poisoned: False, epoch: 49: Average loss: 4.0023, Accuracy: 2613/10000 (26.1300%)
+___Train Local_ResNet_18,  epoch  49, local model 52, internal_epoch   1,  Average loss: 0.0409, Accuracy: 297/636 (46.6981%)
+___Train Local_ResNet_18,  epoch  49, local model 52, internal_epoch   2,  Average loss: 0.0047, Accuracy: 581/636 (91.3522%)
+___Test Local_ResNet_18 poisoned: False, epoch: 49: Average loss: 6.2593, Accuracy: 1118/10000 (11.1800%)
+___Train Local_ResNet_18,  epoch  49, local model 3, internal_epoch   1,  Average loss: 0.0300, Accuracy: 426/781 (54.5455%)
+___Train Local_ResNet_18,  epoch  49, local model 3, internal_epoch   2,  Average loss: 0.0032, Accuracy: 753/781 (96.4149%)
+___Test Local_ResNet_18 poisoned: False, epoch: 49: Average loss: 2.9008, Accuracy: 3930/10000 (39.3000%)
+___Train Local_ResNet_18,  epoch  49, local model 37, internal_epoch   1,  Average loss: 0.0246, Accuracy: 739/1129 (65.4562%)
+___Train Local_ResNet_18,  epoch  49, local model 37, internal_epoch   2,  Average loss: 0.0022, Accuracy: 1087/1129 (96.2799%)
+___Test Local_ResNet_18 poisoned: False, epoch: 49: Average loss: 4.1372, Accuracy: 2447/10000 (24.4700%)
+___Train Local_ResNet_18,  epoch  49, local model 13, internal_epoch   1,  Average loss: 0.0154, Accuracy: 1292/1645 (78.5410%)
+___Train Local_ResNet_18,  epoch  49, local model 13, internal_epoch   2,  Average loss: 0.0028, Accuracy: 1573/1645 (95.6231%)
+___Test Local_ResNet_18 poisoned: False, epoch: 49: Average loss: 2.6539, Accuracy: 4142/10000 (41.4200%)
+___Train Local_ResNet_18,  epoch  49, local model 60, internal_epoch   1,  Average loss: 0.0152, Accuracy: 1720/2227 (77.2339%)
+___Train Local_ResNet_18,  epoch  49, local model 60, internal_epoch   2,  Average loss: 0.0025, Accuracy: 2119/2227 (95.1504%)
+___Test Local_ResNet_18 poisoned: False, epoch: 49: Average loss: 3.2160, Accuracy: 3460/10000 (34.6000%)
+___Train Local_ResNet_18,  epoch  49, local model 2, internal_epoch   1,  Average loss: 0.0433, Accuracy: 257/605 (42.4793%)
+___Train Local_ResNet_18,  epoch  49, local model 2, internal_epoch   2,  Average loss: 0.0056, Accuracy: 550/605 (90.9091%)
+___Test Local_ResNet_18 poisoned: False, epoch: 49: Average loss: 4.3854, Accuracy: 2354/10000 (23.5400%)
+time spent on training: 61.36082935333252
+[foolsgold agg] training data poison_ratio: 0.0  data num: [1475, 1071, 1662, 774, 636, 781, 1129, 1645, 2227, 605]
+[foolsgold agg] considering poison per batch poison_fraction: 0.0
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 49: Average loss: 1.7760, Accuracy: 5644/10000 (56.4400%)
+___Test Target_ResNet_18 poisoned: True, epoch: 49: Average loss: 10.9413, Accuracy: 14/9950 (0.1407%)
+Done in 126.39074087142944 sec.
+Server Epoch:50 choose agents : [49, 40, 16, 77, 7, 27, 99, 2, 88, 90].
+___Train Local_ResNet_18,  epoch  50, local model 49, internal_epoch   1,  Average loss: 0.0424, Accuracy: 168/440 (38.1818%)
+___Train Local_ResNet_18,  epoch  50, local model 49, internal_epoch   2,  Average loss: 0.0118, Accuracy: 372/440 (84.5455%)
+___Test Local_ResNet_18 poisoned: False, epoch: 50: Average loss: 2.3397, Accuracy: 4666/10000 (46.6600%)
+___Train Local_ResNet_18,  epoch  50, local model 40, internal_epoch   1,  Average loss: 0.0197, Accuracy: 1087/1573 (69.1036%)
+___Train Local_ResNet_18,  epoch  50, local model 40, internal_epoch   2,  Average loss: 0.0041, Accuracy: 1458/1573 (92.6891%)
+___Test Local_ResNet_18 poisoned: False, epoch: 50: Average loss: 2.9541, Accuracy: 3823/10000 (38.2300%)
+___Train Local_ResNet_18,  epoch  50, local model 16, internal_epoch   1,  Average loss: 0.0331, Accuracy: 418/708 (59.0395%)
+___Train Local_ResNet_18,  epoch  50, local model 16, internal_epoch   2,  Average loss: 0.0045, Accuracy: 653/708 (92.2316%)
+___Test Local_ResNet_18 poisoned: False, epoch: 50: Average loss: 5.2272, Accuracy: 1871/10000 (18.7100%)
+___Train Local_ResNet_18,  epoch  50, local model 77, internal_epoch   1,  Average loss: 0.0189, Accuracy: 955/1340 (71.2687%)
+___Train Local_ResNet_18,  epoch  50, local model 77, internal_epoch   2,  Average loss: 0.0024, Accuracy: 1280/1340 (95.5224%)
+___Test Local_ResNet_18 poisoned: False, epoch: 50: Average loss: 3.5975, Accuracy: 2921/10000 (29.2100%)
+___Train Local_ResNet_18,  epoch  50, local model 7, internal_epoch   1,  Average loss: 0.0312, Accuracy: 516/891 (57.9125%)
+___Train Local_ResNet_18,  epoch  50, local model 7, internal_epoch   2,  Average loss: 0.0046, Accuracy: 823/891 (92.3681%)
+___Test Local_ResNet_18 poisoned: False, epoch: 50: Average loss: 4.6714, Accuracy: 2261/10000 (22.6100%)
+___Train Local_ResNet_18,  epoch  50, local model 27, internal_epoch   1,  Average loss: 0.0180, Accuracy: 1147/1587 (72.2747%)
+___Train Local_ResNet_18,  epoch  50, local model 27, internal_epoch   2,  Average loss: 0.0037, Accuracy: 1482/1587 (93.3837%)
+___Test Local_ResNet_18 poisoned: False, epoch: 50: Average loss: 3.1563, Accuracy: 3567/10000 (35.6700%)
+___Train Local_ResNet_18,  epoch  50, local model 99, internal_epoch   1,  Average loss: 0.0296, Accuracy: 442/773 (57.1798%)
+___Train Local_ResNet_18,  epoch  50, local model 99, internal_epoch   2,  Average loss: 0.0048, Accuracy: 720/773 (93.1436%)
+___Test Local_ResNet_18 poisoned: False, epoch: 50: Average loss: 4.4422, Accuracy: 2260/10000 (22.6000%)
+___Train Local_ResNet_18,  epoch  50, local model 2, internal_epoch   1,  Average loss: 0.0416, Accuracy: 257/605 (42.4793%)
+___Train Local_ResNet_18,  epoch  50, local model 2, internal_epoch   2,  Average loss: 0.0055, Accuracy: 556/605 (91.9008%)
+___Test Local_ResNet_18 poisoned: False, epoch: 50: Average loss: 4.2074, Accuracy: 2511/10000 (25.1100%)
+___Train Local_ResNet_18,  epoch  50, local model 88, internal_epoch   1,  Average loss: 0.0362, Accuracy: 288/603 (47.7612%)
+___Train Local_ResNet_18,  epoch  50, local model 88, internal_epoch   2,  Average loss: 0.0077, Accuracy: 535/603 (88.7231%)
+___Test Local_ResNet_18 poisoned: False, epoch: 50: Average loss: 3.3870, Accuracy: 3209/10000 (32.0900%)
+___Train Local_ResNet_18,  epoch  50, local model 90, internal_epoch   1,  Average loss: 0.0495, Accuracy: 286/677 (42.2452%)
+___Train Local_ResNet_18,  epoch  50, local model 90, internal_epoch   2,  Average loss: 0.0041, Accuracy: 633/677 (93.5007%)
+___Test Local_ResNet_18 poisoned: False, epoch: 50: Average loss: 7.3966, Accuracy: 736/10000 (7.3600%)
+time spent on training: 63.36506724357605
+[foolsgold agg] training data poison_ratio: 0.0  data num: [440, 1573, 708, 1340, 891, 1587, 773, 605, 603, 677]
+[foolsgold agg] considering poison per batch poison_fraction: 0.0
+[foolsgold agg] wv: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+___Test Target_ResNet_18 poisoned: False, epoch: 50: Average loss: 1.7761, Accuracy: 5638/10000 (56.3800%)
+___Test Target_ResNet_18 poisoned: True, epoch: 50: Average loss: 10.9442, Accuracy: 14/9950 (0.1407%)
+Done in 128.96353316307068 sec.
+Saving all the graphs.
+This run has a label: Sep.06_21.44.44. Visdom environment: tiny
