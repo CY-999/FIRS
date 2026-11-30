@@ -1,2 +1,28 @@
-# Dataset files
-data/tiny-imagenet-200/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS metadata and local settings
+.DS_Store
+__MACOSX/
+Thumbs.db
+.env
+.env.*
+!.env.example
+
+# Datasets and preprocessing inputs
+/data/
+/utils/tiny-imagenet-200/
+/utils/tiny-imagenet-200.zip
+/utils/lending-club-loan-data/
+/utils/lending-club-loan-data.zip
+
+# Logs and generated experiment output
+*.log
+nohup.out
+/saved_models/model_*/
+/alpha_runs/
+/alpha_plots/
