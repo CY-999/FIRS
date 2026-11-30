@@ -55,7 +55,7 @@ def main():
     parser = argparse.ArgumentParser(
         description="Summarize ACC/ASR over different alpha_* folders and plot comparison figures."
     )
-    parser.add_argument("--root", type=str, default="D:\\桌面\\fsdownload\\alpha001_003_01_03_06_1", help="包含 alpha_* 文件夹的根目录（默认当前目录）")
+    parser.add_argument("--root", type=str, default=".", help="包含 alpha_* 文件夹的根目录（默认当前目录）")
     parser.add_argument("--out", type=str, default="alpha_plots", help="输出目录（默认 alpha_plots）")
     parser.add_argument("--mode", type=str, choices=["last", "mean"], default="last",
                         help="如何从每个 CSV 中取 accuracy（last=最后一行，mean=均值）")
